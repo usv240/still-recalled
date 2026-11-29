@@ -1,205 +1,205 @@
 {
  "labeller": "AI reviewers (Claude), 2026-11-25: title and photo, then a second reviewer on photos only",
  "labels": {
-  "1585118663632896": {
+  "fb-65f5332190f3": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep sling between rails, hard headrest, auto-rock unit on leg"
   },
-  "3208006359392321": {
+  "fb-da1023e560c6": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep sling between rails, hard headrest, puppy insert"
   },
-  "1348111227506293": {
+  "fb-4db4d7857611": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "harnessed deep cradle on rocker legs"
   },
-  "1174997201767460": {
+  "fb-840c5fa73b97": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep sling between rails, folding rocker legs, vibration unit"
   },
-  "1096853282889461": {
+  "fb-834cf28ca18b": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "mamaRoo swing"
   },
-  "1148580157831243": {
+  "fb-6691e1becfc4": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "infant rocker seat"
   },
-  "1669683591344753": {
+  "fb-9b141a9a7c93": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "infant-to-toddler rocker"
   },
-  "1050165194735974": {
+  "fb-1572915b329e": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "rocker napper used as storage"
   },
-  "1022209174033970": {
+  "fb-322dde0dd345": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep cradle, harness insert, projector arm, rocker legs"
   },
-  "1712509170204761": {
+  "fb-c93ca268188a": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "baby swing"
   },
-  "2826161497785411": {
+  "fb-bf1c74ee9f2f": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "rocker seat pad on plastic frame"
   },
-  "2095867011048703": {
+  "fb-421bc37688a8": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "glider swing"
   },
-  "1556542876232192": {
+  "fb-821a614e6fdd": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "several baby swings"
   },
-  "1454966063237555": {
+  "fb-363f485a4023": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "harnessed sleeper cradle on low rocker feet"
   },
-  "4324781787836955": {
+  "fb-5ee7b4d97847": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep mesh-sided cradle on folding rocker legs"
   },
-  "2939611863070739": {
+  "fb-eb53303a04b5": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "electric swing seat"
   },
-  "3309399642783600": {
+  "fb-82fa0da1ab4d": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "rocker seat with head support"
   },
-  "1997390847598284": {
+  "fb-9bf51cc2d0d3": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "bouncer seat"
   },
-  "4488709624687196": {
+  "fb-fe00eb482d15": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "box reads Moonlight Rocking Sleeper, pictures baby in sleeper"
   },
-  "1463123332617566": {
+  "fb-9c7cd49f29f2": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "glider swing"
   },
-  "1143128524980986": {
+  "fb-2ff44017e681": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "swing seat with net"
   },
-  "2437085110100888": {
+  "fb-57c637e5cd1a": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "rocker seat on round base"
   },
-  "892718500129348": {
+  "fb-fdc5abc51d07": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep harnessed cradle with canopy; titled sleeper"
   },
-  "1444799477774312": {
+  "fb-70266a758132": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "mesh-sided plush cradle with harness and power cord"
   },
-  "30482966784637106": {
+  "fb-fbd5af3aa307": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep mesh-sided cradle on rocker frame, logo hub"
   },
-  "4471193946486941": {
+  "fb-643cd19325b3": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "bouncer seat close-up"
   },
-  "1679087727348247": {
+  "fb-830adbb14015": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "bedside bassinet"
   },
-  "1593559792571397": {
+  "fb-6e141206c123": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "bedside bassinet, store screenshot"
   },
-  "2537364106676397": {
+  "fb-ecbc1ecfe1c6": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep sling between side rails, rigid head end, tube legs"
   },
-  "1862643301540182": {
+  "fb-081441065f01": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "deep harnessed cradle with canopy on folding legs"
   },
-  "4552380765081886": {
+  "fb-40f1b75f787a": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "plush rocking toys"
   },
-  "1071893385240953": {
+  "fb-2e95ccdc50f9": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,
    "why": "baby swing"
   },
-  "1485563432885066": {
+  "fb-95b048ae8c52": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "photo_checked": true,
    "why": "harnessed sleeper cradle on low rocker frame"
   },
-  "1532655528700015": {
+  "fb-f47bc387f13a": {
    "type": "other",
    "is_it": "no",
    "photo_checked": true,

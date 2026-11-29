@@ -1,560 +1,560 @@
 {
  "labeller": "AI reviewer (Claude), 2026-11-25, titles for all, photos for a sample",
  "labels": {
-  "3DXuxckV2tF4RRxiazJM3z": {
+  "cl-eeb42112807f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe+ lounger; photo shows the dock"
   },
-  "6Xri4kXaVk9xLyTLbtgsvG": {
+  "cl-3990633c7844": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger with covers"
   },
-  "fyzwNPksKnAtaonCkf87z8": {
+  "cl-2ce13921cf79": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe+ dock"
   },
-  "wyec1vFXDGYkg7YDuDV245": {
+  "cl-434521684abe": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a bedside bassinet on legs; title reads as one multi-use bassinet, no separate lounger shown"
   },
-  "kmEcggVwiij2LoPmS2SRRv": {
+  "cl-cdca0bafcace": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": false,
    "why": "generic \"baby lounger\"; photo did not load, cannot tell nest from seat"
   },
-  "twf1xSKT7oNrGjYZnJRyPx": {
+  "cl-50a97226967f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger with covers"
   },
-  "sDLYEYb8Yk1gVPATqkbjXF": {
+  "cl-220c4e160012": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "nrKYjC2d82XanhdCJTaDgo": {
+  "cl-5334a3ffff7c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe dock"
   },
-  "5nNH8doKMVmF5DYz7K5iYV": {
+  "cl-72e56d3baa88": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "DockATot Deluxe, like new"
   },
-  "9nv87X1UaENrqc8amg82ni": {
+  "cl-1826a5b99480": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a BabyBjorn-style bouncer seat"
   },
-  "38oVhfSfFEP58ZaWszRXqz": {
+  "cl-ed88ac6ffdfd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot lounger plus spare cover"
   },
-  "tGMrmc6MQgag3vxvF2WM3z": {
+  "cl-46c801e901d7": {
    "type": "recall:24064",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "LEMO chair, not a HEAO high chair"
   },
-  "5rTycXBxwjhi2xpML2sFiv": {
+  "cl-70f71749b2f9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Baby Delight Snuggle Nest portable in-bed sleeper; photo confirms"
   },
-  "cwWXe2CF88tR1aE3qg3inQ": {
+  "cl-1c9c73aa7211": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "La-La-Me lounger / infant nest; photo shows lounger and cover"
   },
-  "bRf6fH8a5APGSG1dYcpHCY": {
+  "cl-4b52e6c02240": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "La-La-Me lounger / infant nest"
   },
-  "7HPfYbLAKB94bTFV9PAmPv": {
+  "cl-6c8f5ee2d86f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger, like new; photo did not load"
   },
-  "qNkP7sKVskNSZPatC2C6pA": {
+  "cl-b9583ec31d54": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": true,
    "why": "muslin covers only; photo confirms no lounger"
   },
-  "jyhn94L4du9DZnnVe4yb7b": {
+  "cl-e71a01479c02": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cotton baby lounger nest"
   },
-  "m6R3pS8vGn9WkB2ZEFrXa3": {
+  "cl-acdc62854444": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "new DockATot Deluxe; photo did not load"
   },
-  "nSSi6xp4QmbX1EhDKUzGeA": {
+  "cl-a38fc5f1df7b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe with spare cover"
   },
-  "j9Xrkyf5xA9y2YugKTjA5J": {
+  "cl-c03bc8b6f6cd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me Organic lounger"
   },
-  "mBK4CPDPmCgSpktyKYkWp4": {
+  "cl-f5dd2acdf00c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "new baby nest; photo shows a nest-style lounger"
   },
-  "3QsxrpnbkwhLoXdzkrFawL": {
+  "cl-a21d6dffc677": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "new baby nest (same ad as another listing)"
   },
-  "ejdNJCJs5zpGEhsqZem4kz": {
+  "cl-acda957f18d8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a Snuggle Me-style lounger, not a flat pad"
   },
-  "fudZKAaLikcMic5geS5hSH": {
+  "cl-a9d84de59ddd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "CubbyCove nest lounger with canopy; photo confirms"
   },
-  "cj7HRZ25GxshCCM4UUjbiz": {
+  "cl-0aa68bd074b5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe+ lounger"
   },
-  "gWPnUXNzFbuH876qnu9ion": {
+  "cl-14830041a2a0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me Organic with covers"
   },
-  "nVu9WJTCeo73bt52mt7DS7": {
+  "cl-ee429579446b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a baby nest with padded sides"
   },
-  "b8UFgTySYBK3gLkSNjDzDx": {
+  "cl-04fecac09cf9": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a bouncer seat with toy bar"
   },
-  "kdnvbmWcv9maVxfqBecjkN": {
+  "cl-7c8a1791d9ac": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a padded nest with canopy"
   },
-  "sMSs9knz5P8c9cuNcNAudX": {
+  "cl-703d7e1273bb": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "bath tub seat, not a sleeper"
   },
-  "bZerwPKt7Ri6nNkCne3gon": {
+  "cl-e967f4f00fc7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "baby nest lounger; photo confirms"
   },
-  "hsREcWHGkpLXc4GR69VACy": {
+  "cl-907d524ba642": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a flat oval pad with a strap (changing or insert pad), no raised sides"
   },
-  "xtw9z7EwsW2pdUnGaXWVg9": {
+  "cl-f7fb68806aa3": {
    "type": "recall:15145",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "OXO Tot Nest Booster Seat; model and date not checked"
   },
-  "1zd2tVjiAxa4kKaW37Qavw": {
+  "cl-da01f842424f": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "new",
    "photo_checked": true,
    "why": "photo shows a flat contoured cushion pad, not a sided lounger; cannot confirm"
   },
-  "mYCH8t2ufyHn4ZZ4MBpjbw": {
+  "cl-af1b4b49e380": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "new",
    "photo_checked": true,
    "why": "photo shows a flat contoured cushion pad, not a sided lounger; cannot confirm"
   },
-  "86bduMou5Ks6WCif3sCXLx": {
+  "cl-594c47bbf837": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "photo shows an oval lounger with a raised padded rim"
   },
-  "ruqX5kHuQ7A2YCayZmfKK8": {
+  "cl-607408b68a39": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "DockATot Grand Dock; photo shows it in packaging"
   },
-  "gnDh9wPAdC4QRpnEpHUNGs": {
+  "cl-da862e0e3c6d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a nest-style lounger"
   },
-  "jHeadbnjNAxZasM2nDTtwC": {
+  "cl-17fb20b0643e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Baby Delight Snuggle Nest Dream portable in-bed sleeper"
   },
-  "7KyF9M4VJ5i1CXGwadUVkp": {
+  "cl-53d37f36bf02": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a full Snuggle Me lounger"
   },
-  "tEoDHbsUsFKEL9SAiKWkx4": {
+  "cl-5c95114df7dd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "baby lounger nest"
   },
-  "q2AaKRpZEAr4nAtoYjAR79": {
+  "cl-132766239b1f": {
    "type": "recall:15145",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "title says cushion only but photo shows a full Nest booster; model and date not checked"
   },
-  "rjaF5M9MiWaqoqN9FRWkwk": {
+  "cl-53f26a6fdb8c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe lounger"
   },
-  "vgoAPSAev6Skh7RAw2wuw5": {
+  "cl-06e8c330b18d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me Organic lounger"
   },
-  "bSTeptbCgHCV3RAg1Ar3FC": {
+  "cl-1e9c657d4afe": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": true,
    "why": "photo shows a flat foldable travel changing pad"
   },
-  "r8MUPUUzQTDXPqK9ngX5vx": {
+  "cl-20097a543434": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe+ docking station"
   },
-  "uHkQZCce9EKbmijBmQhtrs": {
+  "cl-a56d169465f4": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Bloom Coco is a rocker seat on a frame; photo confirms"
   },
-  "gxP8rso2f42K1Fci4rNnJR": {
+  "cl-1052bb47133b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "photo shows a padded baby nest"
   },
-  "acqccxRDxgWwnhYR3LaBTF": {
+  "cl-5c9f4e4ba5fe": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "photo shows a Snuggle Me-style curved lounger"
   },
-  "1B3DZM1EG11bAeL9A7sKY5": {
+  "cl-c21125dbab55": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe lounger with spare cover"
   },
-  "iNMiPxures5dMTPsSdZZB2": {
+  "cl-81f0e2cad956": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me Organic lounger"
   },
-  "ujdURUENhjt53s2SURQvJs": {
+  "cl-aee8cad62508": {
    "type": "recall:15145",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "OXO Tot Nest Booster Seat; model and date not checked"
   },
-  "fh8dh6HvD4tf8wXe3p1GYN": {
+  "cl-1c4e459e6735": {
    "type": "recall:25030",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Fisher-Price soother, not the Dreamgro mermaid soother"
   },
-  "kvGRQG1kYiaXMRqGjcFPeS": {
+  "cl-f42b6999d960": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "baby nest with pillow; photo confirms"
   },
-  "2FVDkNm77V725QsNDpE6pg": {
+  "cl-b80ec4bea712": {
    "type": "crib_bumper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "padded braided crib bumper; photo shows it in a crib"
   },
-  "g4wkMoaaeCdTEUfhuZjEpd": {
+  "cl-20faba9af245": {
    "type": "crib_bumper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "crib bedding set with a cushioned bumper pad; photo shows the padded set in its bag"
   },
-  "ojWo1xB83cP9CWKPfoR75M": {
+  "cl-a8f15e8c4c56": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows an oval nest with a padded raised rim"
   },
-  "wzz3axvump8gLmeo4rDtQZ": {
+  "cl-2b5958c90485": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler foldable sofa chair"
   },
-  "8RfQQzAMAyyU5huCtWdvT5": {
+  "cl-032b6ab6ea3a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "4JU8hZo96gBtyQBzmNp39u": {
+  "cl-f7c8addfe2ea": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "pZB58nigiHJFc9tpprd722": {
+  "cl-9b0969a33263": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me Organic lounger with covers"
   },
-  "iwjGxkyvi4TUkuMcLHoMof": {
+  "cl-37ad3195a79a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a lounger with padded sides"
   },
-  "x4SJUyGL48CcszTNypcxPR": {
+  "cl-e3c98d2debce": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "title names a lounger plus covers; photo mostly shows the covers"
   },
-  "wmaivvEMPwDf3bCFznGxNq": {
+  "cl-baab9b5d39e9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a Babymoov-style positioning lounger with a raised U"
   },
-  "ayB8ffLQC1s9ddiNNATtJX": {
+  "cl-c8238780113b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "asLp4n3fV3M4D858GrLJvU": {
+  "cl-ffb1ddf7da44": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows a nest-style baby lounger with its manual"
   },
-  "bDjfkdJ1734zuTQ49LL5V4": {
+  "cl-75f33584e09f": {
    "type": "recall:03111",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows loose figures and a well, not the Animal Sounds Farm"
   },
-  "onCQqz1JAsXy1jkywaMt3b": {
+  "cl-b30ec786c1c9": {
    "type": "recall:10313",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "1970s Sesame Street playset, not the Campsite"
   },
-  "bA3b2BXCBeGT9XrCycoCZe": {
+  "cl-89850eb0ce9c": {
    "type": "recall:10313",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows the Fun Sounds Farm, not the Campsite"
   },
-  "6eRn1NhxBH4XvuxqXuqPr7": {
+  "cl-daa8c1b6d8d4": {
    "type": "recall:03111",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows loose figures and a well, not the Animal Sounds Farm"
   },
-  "9uytZNudJQqR4U5fu5yjgs": {
+  "cl-71b38d00b10a": {
    "type": "recall:03111",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows loose figures and a well, not the Animal Sounds Farm"
   },
-  "f67JEcmiUjeXbYX6nuD1u6": {
+  "cl-528d0b9b1448": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "DockATot Deluxe+, like new"
   },
-  "7WGPh8VSoiQmbjN621j8g9": {
+  "cl-87f862a4ba0f": {
    "type": "recall:85037",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "CD player toy, not Honkers plush"
   },
-  "8dmwYFVKeK64Sft2rQBrrj": {
+  "cl-0b5d0312dee5": {
    "type": "recall:20174",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "UTV fan wiring harness, not an IMMI seat harness"
   },
-  "aw81wCNyP1aqa46gFzwe9t": {
+  "cl-0dd7eb5a88fe": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Nest Harmony portable in-bed sleeper; photo confirms"
   },
-  "iiSRdmMNXs5b3v4JuNXDad": {
+  "cl-861f7e8c4505": {
    "type": "recall:07286",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Sleepi crib with a Naturepedic mattress, not the recalled Stokke foam mattress"
   },
-  "5VS7NrHWh3XBZKAkP7N8fX": {
+  "cl-f395f0d8e8fe": {
    "type": "recall:07061",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Wii games, not the controller wrist straps"
   },
-  "pq1FJxxrFDw3VHKyG4UJRR": {
+  "cl-d08cdf7fd138": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Babymoov Cosydream positioning lounger; photo confirms"
   },
-  "jKYbWYDx3gDH4wJF9KmX1s": {
+  "cl-bcea54ff2402": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
@@ -570,48 +570,48 @@
    "changed": 3
   },
   "ids": [
-   "3DXuxckV2tF4RRxiazJM3z",
-   "wyec1vFXDGYkg7YDuDV245",
-   "9nv87X1UaENrqc8amg82ni",
-   "5rTycXBxwjhi2xpML2sFiv",
-   "cwWXe2CF88tR1aE3qg3inQ",
-   "qNkP7sKVskNSZPatC2C6pA",
-   "mBK4CPDPmCgSpktyKYkWp4",
-   "ejdNJCJs5zpGEhsqZem4kz",
-   "fudZKAaLikcMic5geS5hSH",
-   "nVu9WJTCeo73bt52mt7DS7",
-   "b8UFgTySYBK3gLkSNjDzDx",
-   "kdnvbmWcv9maVxfqBecjkN",
-   "bZerwPKt7Ri6nNkCne3gon",
-   "hsREcWHGkpLXc4GR69VACy",
-   "xtw9z7EwsW2pdUnGaXWVg9",
-   "1zd2tVjiAxa4kKaW37Qavw",
-   "mYCH8t2ufyHn4ZZ4MBpjbw",
-   "86bduMou5Ks6WCif3sCXLx",
-   "ruqX5kHuQ7A2YCayZmfKK8",
-   "gnDh9wPAdC4QRpnEpHUNGs",
-   "7KyF9M4VJ5i1CXGwadUVkp",
-   "q2AaKRpZEAr4nAtoYjAR79",
-   "bSTeptbCgHCV3RAg1Ar3FC",
-   "uHkQZCce9EKbmijBmQhtrs",
-   "gxP8rso2f42K1Fci4rNnJR",
-   "acqccxRDxgWwnhYR3LaBTF",
-   "ujdURUENhjt53s2SURQvJs",
-   "kvGRQG1kYiaXMRqGjcFPeS",
-   "2FVDkNm77V725QsNDpE6pg",
-   "g4wkMoaaeCdTEUfhuZjEpd",
-   "ojWo1xB83cP9CWKPfoR75M",
-   "iwjGxkyvi4TUkuMcLHoMof",
-   "x4SJUyGL48CcszTNypcxPR",
-   "wmaivvEMPwDf3bCFznGxNq",
-   "asLp4n3fV3M4D858GrLJvU",
-   "bDjfkdJ1734zuTQ49LL5V4",
-   "bA3b2BXCBeGT9XrCycoCZe",
-   "6eRn1NhxBH4XvuxqXuqPr7",
-   "9uytZNudJQqR4U5fu5yjgs",
-   "aw81wCNyP1aqa46gFzwe9t",
-   "iiSRdmMNXs5b3v4JuNXDad",
-   "pq1FJxxrFDw3VHKyG4UJRR"
+   "cl-eeb42112807f",
+   "cl-434521684abe",
+   "cl-1826a5b99480",
+   "cl-70f71749b2f9",
+   "cl-1c9c73aa7211",
+   "cl-b9583ec31d54",
+   "cl-f5dd2acdf00c",
+   "cl-acda957f18d8",
+   "cl-a9d84de59ddd",
+   "cl-ee429579446b",
+   "cl-04fecac09cf9",
+   "cl-7c8a1791d9ac",
+   "cl-e967f4f00fc7",
+   "cl-907d524ba642",
+   "cl-f7fb68806aa3",
+   "cl-da01f842424f",
+   "cl-af1b4b49e380",
+   "cl-594c47bbf837",
+   "cl-607408b68a39",
+   "cl-da862e0e3c6d",
+   "cl-53d37f36bf02",
+   "cl-132766239b1f",
+   "cl-1e9c657d4afe",
+   "cl-a56d169465f4",
+   "cl-1052bb47133b",
+   "cl-5c9f4e4ba5fe",
+   "cl-aee8cad62508",
+   "cl-f42b6999d960",
+   "cl-b80ec4bea712",
+   "cl-20faba9af245",
+   "cl-a8f15e8c4c56",
+   "cl-37ad3195a79a",
+   "cl-e3c98d2debce",
+   "cl-baab9b5d39e9",
+   "cl-ffb1ddf7da44",
+   "cl-75f33584e09f",
+   "cl-89850eb0ce9c",
+   "cl-daa8c1b6d8d4",
+   "cl-71b38d00b10a",
+   "cl-0dd7eb5a88fe",
+   "cl-861f7e8c4505",
+   "cl-d08cdf7fd138"
   ],
   "note": "every title-unclear listing whose photo loaded, a sample of title-yes listings, and several no and recall listings were checked by photo; 3 photos did not load"
  }

@@ -1,19 +1,19 @@
 {
  "pageKey": "ebay:preview:graco stroller",
- "url": "https://www.ebay.com/sch/i.html?_nkw=graco%20stroller",
+ "url": "link:removed",
  "site": "ebay",
  "scope": "graco stroller",
  "kind": "search",
  "total": 8,
  "order": 8,
  "results": {
-  "366770169920": {
-   "id": "366770169920",
+  "eb-ce104bd8dec8": {
+   "id": "eb-ce104bd8dec8",
    "listing": {
     "title": "Chicco Activ3 Jogging Stroller - Eclipse Brand New with box",
     "price": "$295.00",
-    "image": "https://i.ebayimg.com/images/g/E68AAeSwToFq4-3p/s-l500.webp",
-    "url": "https://www.ebay.com/itm/366770169920"
+    "image": "photo:removed",
+    "url": "listing:eb-ce104bd8dec8"
    },
    "level": "none",
    "kind": null,
@@ -31,13 +31,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 0
   },
-  "198795185259": {
-   "id": "198795185259",
+  "eb-72b4c14a64a2": {
+   "id": "eb-72b4c14a64a2",
    "listing": {
     "title": "Graco Single Folding Stroller w/ Canopy Hood & Cup Holder, Black/Gray",
     "price": "$35.00",
-    "image": "https://i.ebayimg.com/images/g/GY0AAeSwiAJq-K96/s-l500.webp",
-    "url": "https://www.ebay.com/itm/198795185259"
+    "image": "photo:removed",
+    "url": "listing:eb-72b4c14a64a2"
    },
    "level": "none",
    "kind": null,
@@ -55,13 +55,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 1
   },
-  "188005835808": {
-   "id": "188005835808",
+  "eb-872e600024fa": {
+   "id": "eb-872e600024fa",
    "listing": {
     "title": "Graco Modes Nest2Grow DLX Travel System Riordan Fashion NEW! SnugRide SnugFit",
     "price": "$521.99",
-    "image": "https://i.ebayimg.com/images/g/EyQAAeSwalhpe4Nb/s-l500.webp",
-    "url": "https://www.ebay.com/itm/188005835808"
+    "image": "photo:removed",
+    "url": "listing:eb-872e600024fa"
    },
    "level": "none",
    "kind": null,
@@ -79,13 +79,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 2
   },
-  "168852418845": {
-   "id": "168852418845",
+  "eb-5fda26f138fa": {
+   "id": "eb-5fda26f138fa",
    "listing": {
     "title": "Graco Modes Pramette Travel System",
     "price": "$299.50",
-    "image": "https://i.ebayimg.com/images/g/zY0AAeSwLDBq8xac/s-l500.webp",
-    "url": "https://www.ebay.com/itm/168852418845"
+    "image": "photo:removed",
+    "url": "listing:eb-5fda26f138fa"
    },
    "level": "none",
    "kind": null,
@@ -103,13 +103,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 3
   },
-  "128189432621": {
-   "id": "128189432621",
+  "eb-242c8e54f21c": {
+   "id": "eb-242c8e54f21c",
    "listing": {
     "title": "Graco Outpace LX All-Terrain 3-Wheel Baby Stroller One-Hand Quick Fold Single",
     "price": "$110.00",
-    "image": "https://i.ebayimg.com/images/g/dXUAAeSwfVdq9ORp/s-l500.webp",
-    "url": "https://www.ebay.com/itm/128189432621"
+    "image": "photo:removed",
+    "url": "listing:eb-242c8e54f21c"
    },
    "level": "none",
    "kind": null,
@@ -127,13 +127,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 4
   },
-  "206678212210": {
-   "id": "206678212210",
+  "eb-571e2d3d9ae6": {
+   "id": "eb-571e2d3d9ae6",
    "listing": {
     "title": "Graco Single Traditional Stroller, Brown/Gray, Folding w/ Canopy & Cup Holder",
     "price": "$50.00",
-    "image": "https://i.ebayimg.com/images/g/k4gAAeSwFClq7N93/s-l500.webp",
-    "url": "https://www.ebay.com/itm/206678212210"
+    "image": "photo:removed",
+    "url": "listing:eb-571e2d3d9ae6"
    },
    "level": "none",
    "kind": null,
@@ -151,13 +151,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 5
   },
-  "860119593058": {
-   "id": "860119593058",
+  "eb-36169d38a378": {
+   "id": "eb-36169d38a378",
    "listing": {
     "title": "Graco Outpace LX All-Terrain Travel System SnugRide Lite Seat & Stroller Briggs",
     "price": "$240.00",
-    "image": "https://i.ebayimg.com/images/g/u9QAAeSwvvRq7hqz/s-l500.webp",
-    "url": "https://www.ebay.com/itm/860119593058"
+    "image": "photo:removed",
+    "url": "listing:eb-36169d38a378"
    },
    "level": "none",
    "kind": null,
@@ -175,13 +175,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 6
   },
-  "820309355604": {
-   "id": "820309355604",
+  "eb-21d2a81d2c5c": {
+   "id": "eb-21d2a81d2c5c",
    "listing": {
     "title": "Vintage Century Graco Stroller Blue Watercolor Pastel 1990 Retro Hard To Find",
     "price": "$180.00",
-    "image": "https://i.ebayimg.com/images/g/uCMAAeSw~Fpq6WWG/s-l500.webp",
-    "url": "https://www.ebay.com/itm/820309355604"
+    "image": "photo:removed",
+    "url": "listing:eb-21d2a81d2c5c"
    },
    "level": "none",
    "kind": null,

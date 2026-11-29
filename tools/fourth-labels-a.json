@@ -2,7 +2,7 @@
   "labeller": "blind AI review (Claude), title + one photo + every CPSC recall since 1973",
   "labelled_at": "2026-11-18T23:09:05.468Z",
   "labels": {
-    "128201525495": {
+    "eb-221eabfb83f2": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -11,7 +11,7 @@
       "note": "Bedside sleeper on legs with mesh sides; no CPSC recall for Baby Delight Beside Me Dreamer.",
       "confidence": "high"
     },
-    "198730299083": {
+    "eb-b4537d60a569": {
       "item": "product",
       "recall_ids": [
         "86044"
@@ -22,7 +22,7 @@
       "note": "Vintage woven wicker bassinet on folding legs, maker not shown; Badger Basket recalled wicker folding-leg bassinets made 1958-1982 (leg-brace collapse), so check the tag and date.",
       "confidence": "low"
     },
-    "366775007235": {
+    "eb-2b087231ad1f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -31,7 +31,7 @@
       "note": "Unbranded mesh-sided bassinet on legs; no matching recall.",
       "confidence": "high"
     },
-    "198403098806": {
+    "eb-d8c26f8cf9e0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -40,7 +40,7 @@
       "note": "HALO Bassinest swivel sleeper on a stand; no CPSC recall for the Bassinest.",
       "confidence": "high"
     },
-    "188904919298": {
+    "eb-1f2667fa8151": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -49,7 +49,7 @@
       "note": "Chicco Close to You bedside bassinet on a pedestal base; no CPSC recall.",
       "confidence": "high"
     },
-    "206693836702": {
+    "eb-ebda1d61e686": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -58,7 +58,7 @@
       "note": "Graco SmartSense soothing bassinet on legs; no CPSC recall.",
       "confidence": "high"
     },
-    "267692458483": {
+    "eb-0c1ff5d02d29": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -67,7 +67,7 @@
       "note": "Eddie Bauer fold-out travel bed shown folded as a bag; likely a padded in-bed/floor sleeper, but the photo can't confirm. Eddie Bauer recalls cover play yards and rocking bassinets, not this.",
       "confidence": "low"
     },
-    "307248976390": {
+    "eb-33292ca30bd2": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -76,7 +76,7 @@
       "note": "Eddie Bauer fold-out travel bassinet shown folded as a carry bag; likely a padded in-bed/floor sleeper, but the photo can't confirm. Not a recalled Eddie Bauer model.",
       "confidence": "low"
     },
-    "358773897710": {
+    "eb-e5d84b911c21": {
       "item": "product",
       "recall_ids": [
         "86044"
@@ -87,7 +87,7 @@
       "note": "Vintage woven wicker bassinet with hood on folding legs, maker not shown; Badger Basket recalled wicker folding-leg bassinets made 1958-1982, so check the tag.",
       "confidence": "low"
     },
-    "336785506211": {
+    "eb-258e848ecdaa": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -96,7 +96,7 @@
       "note": "Photo shows a padded portable baby bed with canopy sitting on the floor, an in-bed/travel sleeper; LulyBoo is not recalled.",
       "confidence": "high"
     },
-    "407342478688": {
+    "eb-75a12c7f986c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -105,7 +105,7 @@
       "note": "Wooden slatted cradle on legs, no brand; no matching recall.",
       "confidence": "high"
     },
-    "377657141563": {
+    "eb-79b953163755": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -114,7 +114,7 @@
       "note": "Snuggle Me infant lounger cushion (photo shows the lounger); a lounger type, not a CPSC recall.",
       "confidence": "high"
     },
-    "407345760910": {
+    "eb-df6dce945dac": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -123,7 +123,7 @@
       "note": "Quilted padded nest/lounger pad; MOONSEA's recall (24731) is pack-and-play mattresses, not this.",
       "confidence": "low"
     },
-    "267753827449": {
+    "eb-58469e3df0ed": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -132,7 +132,7 @@
       "note": "Safety 1st Nap and Go rocking bassinet with flat mesh bed on rocker legs; not in any recall.",
       "confidence": "high"
     },
-    "318870010168": {
+    "eb-83f1a47972d6": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -141,7 +141,7 @@
       "note": "Comfy BabyNest baby lounger (photo shows the brand label); a lounger type, no recall.",
       "confidence": "high"
     },
-    "860036655312": {
+    "eb-d4911d233107": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -150,7 +150,7 @@
       "note": "Comfy BabyNest lounger in its packaging; a lounger type, no recall.",
       "confidence": "high"
     },
-    "820213996522": {
+    "eb-b9a995aa2a6b": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -159,7 +159,7 @@
       "note": "Pink oval padded lounger pod (DockATot-style); a lounger type, no recall.",
       "confidence": "high"
     },
-    "358195671813": {
+    "eb-7d901cc2b373": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -168,7 +168,7 @@
       "note": "Snuggle Me infant lounger shown; a lounger type, no recall.",
       "confidence": "high"
     },
-    "227179946885": {
+    "eb-3d7e2c61248d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -177,7 +177,7 @@
       "note": "Loevin portable baby lounger (photo shows it zipped into a bag); title says it's a lounger; no recall.",
       "confidence": "high"
     },
-    "377329286567": {
+    "eb-cb0f0020c0c3": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -186,7 +186,7 @@
       "note": "Pink oval padded baby lounger shown; a lounger type.",
       "confidence": "high"
     },
-    "840119072833": {
+    "eb-b11af6b038fa": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -195,7 +195,7 @@
       "note": "Mamababy T629 stroller; no CPSC recall.",
       "confidence": "high"
     },
-    "168839908481": {
+    "eb-ad1b4b21d5b5": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -204,7 +204,7 @@
       "note": "Maxi-Cosi Zelia Luxe travel system in its box; no CPSC recall.",
       "confidence": "high"
     },
-    "840142361155": {
+    "eb-3d091fd57ebf": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -213,7 +213,7 @@
       "note": "Orbit Baby stroller; no CPSC recall for Orbit Baby.",
       "confidence": "high"
     },
-    "327452690178": {
+    "eb-20669f74e1a7": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -222,7 +222,7 @@
       "note": "Special Tomato 6200 special-needs jogger; no CPSC recall.",
       "confidence": "high"
     },
-    "198766596337": {
+    "eb-3fbcbb6ec263": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -231,7 +231,7 @@
       "note": "Ingenuity 3Dmini umbrella stroller; no CPSC recall.",
       "confidence": "high"
     },
-    "920153716967": {
+    "eb-ad3956451843": {
       "item": "product",
       "recall_ids": [
         "10033",
@@ -243,7 +243,7 @@
       "note": "Maclaren Triumph umbrella stroller; all Maclaren umbrella strollers sold before Nov 2009 were recalled for hinge fingertip amputations, and the listing doesn't show the date.",
       "confidence": "high"
     },
-    "407369728142": {
+    "eb-3b9f867c3ce2": {
       "item": "product",
       "recall_ids": [
         "22772"
@@ -254,7 +254,7 @@
       "note": "Baby Trend 3-wheel jogger with parent tray, model not shown; the Cityscape Travel Jogger (TJ75B12A, gray) was recalled, so check the label.",
       "confidence": "low"
     },
-    "168867422648": {
+    "eb-cc16efae37bc": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -263,7 +263,7 @@
       "note": "gb Pockit Air stroller; no CPSC recall.",
       "confidence": "high"
     },
-    "820280450932": {
+    "eb-7ba955d0c71a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -272,7 +272,7 @@
       "note": "Joie folding stroller; no CPSC recall.",
       "confidence": "high"
     },
-    "920023545919": {
+    "eb-a495c5e4fa00": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -281,7 +281,7 @@
       "note": "Baby Jogger City Tour; Baby Jogger recalls cover City Mini, City Versa, adaptors and jump seats, not the City Tour.",
       "confidence": "high"
     },
-    "227620297836": {
+    "eb-5f2dca87ef2c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -290,7 +290,7 @@
       "note": "Infans folding seated walker; no CPSC recall for Infans walkers.",
       "confidence": "high"
     },
-    "377631761786": {
+    "eb-0a5ec483db93": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -299,7 +299,7 @@
       "note": "Unbranded seated activity walker; no identifiable recall.",
       "confidence": "high"
     },
-    "198790659487": {
+    "eb-afd9a804e95d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -308,7 +308,7 @@
       "note": "VTech Stroll & Discover push walker toy; no CPSC recall.",
       "confidence": "high"
     },
-    "940066488652": {
+    "eb-3ea8c325bbf7": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -317,7 +317,7 @@
       "note": "KidsEmbrace Batman car-style walker; no CPSC recall.",
       "confidence": "high"
     },
-    "227611214279": {
+    "eb-592b69b42912": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -326,7 +326,7 @@
       "note": "Juppy walking harness; no CPSC recall.",
       "confidence": "high"
     },
-    "188926686504": {
+    "eb-920af19c45dd": {
       "item": "product",
       "recall_ids": [
         "04064"
@@ -337,7 +337,7 @@
       "note": "Graco Mobile Entertainer walker; Graco recalled the blue-antenna bumble bee toys shipped with Tot Wheels Mobile Entertainers made 2001-2003. No toy shows on the tray, but the model and date aren't shown.",
       "confidence": "low"
     },
-    "900023346491": {
+    "eb-324685bae449": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -346,7 +346,7 @@
       "note": "Sesame Street seated walker; no CPSC recall.",
       "confidence": "high"
     },
-    "237181637335": {
+    "eb-e87a3bc4f7e3": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -355,7 +355,7 @@
       "note": "1960s Hoola Coupe circular walker with box; not the recalled Century Super Coupe (8209/8210, 1982).",
       "confidence": "high"
     },
-    "860085765775": {
+    "eb-5ad87d481d44": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -364,7 +364,7 @@
       "note": "Batmobile car-style walker; no CPSC recall.",
       "confidence": "high"
     },
-    "236953678129": {
+    "eb-7bcb41e788ee": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -373,7 +373,7 @@
       "note": "Vintage Graco Round About walker #4700Y; Graco's walker tray recall covered only Tot Wheels II 45537.",
       "confidence": "high"
     },
-    "168856310874": {
+    "eb-78f34d9540dd": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -382,7 +382,7 @@
       "note": "Photo shows a Raggedy Ann & Andy crib set that includes a padded bumper strip.",
       "confidence": "high"
     },
-    "206486079395": {
+    "eb-1752aec115e1": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -391,7 +391,7 @@
       "note": "Simplicity 9524 sewing pattern, not a product.",
       "confidence": "high"
     },
-    "237179418379": {
+    "eb-85712b147f26": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -400,7 +400,7 @@
       "note": "Kwik Sew 3075 sewing pattern, not a product.",
       "confidence": "high"
     },
-    "880120990319": {
+    "eb-814ae6ab90fe": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -409,7 +409,7 @@
       "note": "American Girl Bitty Baby doll crib with doll-size bedding.",
       "confidence": "high"
     },
-    "960149371366": {
+    "eb-6a1aada8c333": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -418,7 +418,7 @@
       "note": "Doll-size crib bumper for an American Girl Bitty Baby (the photo shows the doll bumper only).",
       "confidence": "high"
     },
-    "356104037965": {
+    "eb-3ebc8210914f": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -427,7 +427,7 @@
       "note": "McCall's 8549 sewing pattern, not a product.",
       "confidence": "high"
     },
-    "177406342834": {
+    "eb-769b2e53e79f": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -436,7 +436,7 @@
       "note": "Rock-A-Bye Quilts pattern leaflet, not a product.",
       "confidence": "high"
     },
-    "277332890161": {
+    "eb-d959f989d42c": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -445,7 +445,7 @@
       "note": "Simplicity 9140 sewing pattern, not a product.",
       "confidence": "high"
     },
-    "267830451092": {
+    "eb-aca05f9321f0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -454,7 +454,7 @@
       "note": "Glenna Jean crib set; the photo shows padded bumper panels with ties alongside the quilt.",
       "confidence": "high"
     },
-    "198254468315": {
+    "eb-93b09a87409d": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -463,7 +463,7 @@
       "note": "Retired American Girl Bitty Baby doll crib bumper and blanket.",
       "confidence": "high"
     },
-    "920043265330": {
+    "eb-d3409530a73a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -472,7 +472,7 @@
       "note": "Fisher-Price Flutterbye Dreams open-top swing; that model is not in any Fisher-Price swing recall.",
       "confidence": "high"
     },
-    "137937708797": {
+    "eb-a3bedacc1365": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -481,7 +481,7 @@
       "note": "Loose Fisher-Price swing motor/control unit only.",
       "confidence": "high"
     },
-    "137936856486": {
+    "eb-b081ef3c0a5f": {
       "item": "part",
       "recall_ids": [
         "25009"
@@ -492,7 +492,7 @@
       "note": "Replacement seat pad and plush headrest for My Little Snugapuppy Cradle 'n Swing X7345. Recall 25009 tells owners to remove and destroy exactly this headrest and body insert (suffocation; 5 deaths).",
       "confidence": "high"
     },
-    "137937459364": {
+    "eb-375b84f7ca3a": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -501,7 +501,7 @@
       "note": "Bare Cradle 'n Swing seat shell and rails only, model not shown; a part, not a whole swing.",
       "confidence": "high"
     },
-    "840111661944": {
+    "eb-24e6ed4975ae": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -510,7 +510,7 @@
       "note": "Fisher-Price AC adapter only.",
       "confidence": "high"
     },
-    "157951122996": {
+    "eb-ec0ac2762f2a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -519,7 +519,7 @@
       "note": "Pink Fisher-Price portable take-along swing; not the recalled Rainforest Take-Along (K7203/K7192/K7195) or a Snuga model.",
       "confidence": "high"
     },
-    "880100214153": {
+    "eb-d95e3549ed2f": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -528,7 +528,7 @@
       "note": "Battery cover with warning label only.",
       "confidence": "high"
     },
-    "880092458706": {
+    "eb-b879fb73a931": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -537,7 +537,7 @@
       "note": "Three plush mobile toys only.",
       "confidence": "high"
     },
-    "267276068954": {
+    "eb-a80a9acd1429": {
       "item": "product",
       "recall_ids": [
         "25009",
@@ -549,7 +549,7 @@
       "note": "Fisher-Price motorized swing, model not shown (the photo shows mostly a Boppy pillow and toys); several Fisher-Price cradle swings are recalled, so check the model number.",
       "confidence": "low"
     },
-    "188348659522": {
+    "eb-13f7e6aee46b": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",

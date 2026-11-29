@@ -1960,6 +1960,12 @@ recordings. Every number the video prints on screen comes from the recording it 
 
 ## Reproduce
 
+**The saved listings carry no links.** Each saved listing keeps its title, price, search and labels. Links to the
+listings and to the sellers' photos were removed on November 28, 2026, and each item number was replaced with a code,
+to protect the sellers. Every scoring command below runs on the saved files and prints the same numbers as before
+(16 of 16 outputs compared). The commands that look at photos again (`eval-run`, `single-run`, `rerun-all`) need a
+newly collected set, which `tools/collector.mjs` and `tools/census.mjs` make.
+
 ```
 npm install && npm run build
 node tools/collector.mjs                    # local test server on :8766

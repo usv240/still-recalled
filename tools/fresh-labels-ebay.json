@@ -2,7 +2,7 @@
   "labeller": "blind AI review (Claude), title + one photo + CPSC data",
   "labelled_at": "2026-11-15T22:47:41Z",
   "labels": {
-    "960200642239": {
+    "eb-e9362319900b": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -12,7 +12,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "377618944482": {
+    "eb-7e3d94fd06ef": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -22,7 +22,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206673754992": {
+    "eb-a7291d1635cd": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -32,7 +32,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "920038195360": {
+    "eb-ce05c9b92040": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -42,7 +42,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "257845447676": {
+    "eb-c070490f61e3": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -52,7 +52,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "960200603961": {
+    "eb-e6b5c6bca5a8": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -62,7 +62,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "920144774020": {
+    "eb-86b7dc59e8d8": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -72,7 +72,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "157393698561": {
+    "eb-be9ec67aa675": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -82,7 +82,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "880035667726": {
+    "eb-ecb043652c90": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -92,7 +92,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "168856527618": {
+    "eb-375b9c877b16": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -102,7 +102,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147564731955": {
+    "eb-8db28ce7f771": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -112,7 +112,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "168811251006": {
+    "eb-0d4c559e97aa": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -122,7 +122,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "388627711907": {
+    "eb-4bae4ccad4de": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -132,7 +132,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366812246764": {
+    "eb-eaf4a35b3ab3": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -142,7 +142,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860027155400": {
+    "eb-1da94824c074": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -152,7 +152,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206701345774": {
+    "eb-8ea120636c92": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -162,7 +162,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "277757355366": {
+    "eb-7ed41f7f30a2": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -172,7 +172,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "277760197287": {
+    "eb-37bb0dfd31a6": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -182,7 +182,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "277757318559": {
+    "eb-45af3c9a5bd6": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -192,7 +192,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "277760410565": {
+    "eb-bf25a3abcbe8": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -202,7 +202,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "277760410556": {
+    "eb-745026174a4f": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -212,7 +212,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366810369290": {
+    "eb-8b0de6e83e6b": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -222,7 +222,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "168861196484": {
+    "eb-5f50e0897ceb": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -232,7 +232,7 @@
       "confidence": "high",
       "outside_db": "Carter's-made zip footed sleepers, CPSC 13-167 (2013, zipper choking), incl. a Child of Mine blue-striped 'Little Brother' style; sizes NB-9M only, so this preemie lot is unlikely."
     },
-    "377635400740": {
+    "eb-009eed8abdb3": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -242,7 +242,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "407317447355": {
+    "eb-70ac52b897ca": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -252,7 +252,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307278350969": {
+    "eb-59f2a12e4c19": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -262,7 +262,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "287731786519": {
+    "eb-6d4ed9925044": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -272,7 +272,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860144812482": {
+    "eb-366277d3a79e": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -282,7 +282,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366808010277": {
+    "eb-d205a8605326": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -292,7 +292,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "960197365269": {
+    "eb-d0c62181577d": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -302,7 +302,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "820351445592": {
+    "eb-61415b681bfa": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -312,7 +312,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "840132389266": {
+    "eb-aae9445e66e7": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -322,7 +322,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "188957402106": {
+    "eb-0901e66befb7": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -332,7 +332,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "336091850014": {
+    "eb-164359d0cc73": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -342,7 +342,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860135301212": {
+    "eb-9a474bae73f5": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -352,7 +352,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "336636425677": {
+    "eb-e383e7cf462f": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -362,7 +362,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206578468935": {
+    "eb-237af599f827": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -372,7 +372,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "237179701821": {
+    "eb-afa1b7a9af65": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -382,7 +382,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147642420926": {
+    "eb-8f4978fa94d1": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -392,7 +392,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "197576578980": {
+    "eb-3d7b958a9caa": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -402,7 +402,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307142236357": {
+    "eb-e151fdc1a29c": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -412,7 +412,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "227615522061": {
+    "eb-ad8910f0fed5": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -422,7 +422,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "377604346326": {
+    "eb-2879ea62be1e": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -432,7 +432,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "146789243816": {
+    "eb-0ef912074279": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -442,7 +442,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "318866483780": {
+    "eb-5918e0b09959": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -452,7 +452,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "800637867133": {
+    "eb-1f4c1d18e75c": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -462,7 +462,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307103272027": {
+    "eb-28b14480613d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -472,7 +472,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "227610258481": {
+    "eb-5a47eeb2554c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -482,7 +482,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "186967261919": {
+    "eb-6081cff39f64": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -492,7 +492,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "184315042284": {
+    "eb-6e1c25f62de9": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -502,7 +502,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "186985661433": {
+    "eb-61d28d97000d": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -512,7 +512,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "185818193171": {
+    "eb-3d2f7aeb8322": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -522,7 +522,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "185818179150": {
+    "eb-01ab52952b61": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -532,7 +532,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "800122949302": {
+    "eb-3cf88b3ad124": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -542,7 +542,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "920076205965": {
+    "eb-0a8a1332768c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -552,7 +552,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366797743790": {
+    "eb-748805ccf4bf": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -562,7 +562,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "860145234508": {
+    "eb-05aea42d5b6d": {
       "item": "other",
       "recall_ids": [],
       "recall_match": "no",
@@ -572,7 +572,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "377371520009": {
+    "eb-da5e836ab156": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -582,7 +582,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147681812682": {
+    "eb-4c41eb8a1416": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -592,7 +592,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "900089472119": {
+    "eb-9ce191f7aeeb": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -602,7 +602,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "117523425949": {
+    "eb-2bd59d5fc529": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -612,7 +612,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "287731935663": {
+    "eb-6155e8718d5f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -622,7 +622,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "257854152927": {
+    "eb-e4b6ad3beb32": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -632,7 +632,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366812315964": {
+    "eb-54ad1dbce676": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -642,7 +642,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "227610219902": {
+    "eb-f668528ff79b": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -652,7 +652,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "158167390378": {
+    "eb-e76f8c38d883": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -662,7 +662,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147451817769": {
+    "eb-30a588443fc2": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -672,7 +672,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "317206104012": {
+    "eb-de13e34d2958": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -682,7 +682,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "397887712712": {
+    "eb-52fcbcce1614": {
       "item": "product",
       "recall_ids": [
         "24324"
@@ -694,7 +694,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "377498728680": {
+    "eb-1e6beb721808": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -704,7 +704,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "267842856495": {
+    "eb-bdb8040b7980": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -714,7 +714,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "236864625011": {
+    "eb-e2aa1e6e8e59": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -724,7 +724,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147533505044": {
+    "eb-e376ae5f745d": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -734,7 +734,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "167397933092": {
+    "eb-ff52dc8d0e8c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -744,7 +744,7 @@
       "confidence": "low",
       "outside_db": "Arm's Reach Original/Universal Co-Sleepers made Sep 1997-Dec 2001, models starting 8108/8133/8111/8112/8199/8311 (CPSC 11-187, 2011); listed model 9111-N is not among them."
     },
-    "158194841587": {
+    "eb-665eaac195bc": {
       "item": "toy",
       "recall_ids": [],
       "recall_match": "no",
@@ -754,7 +754,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "960022649882": {
+    "eb-ac56acba4dc9": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -764,7 +764,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "960069258925": {
+    "eb-b1d7d3f8bb6c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -774,7 +774,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "940065835667": {
+    "eb-96e601ed5189": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -784,7 +784,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "237129411991": {
+    "eb-8d8064303ed5": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -794,7 +794,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "287730258333": {
+    "eb-47aeb03d0d16": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -804,7 +804,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "137914334356": {
+    "eb-9355812a53f7": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -814,7 +814,7 @@
       "confidence": "high",
       "outside_db": "Graco strollers made before June 1989 with uncovered recline brackets (Travel-Mate, Stroll-A-Bed, Elite, Brougham, Regency, Premier), CPSC 90-157; check if this 470 model is one."
     },
-    "860142866597": {
+    "eb-a7904a3857ff": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -824,7 +824,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "940092180541": {
+    "eb-0e70a216101f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -834,7 +834,7 @@
       "confidence": "high",
       "outside_db": "Peg Perego Venezia and Pliko-P3 strollers made 2004-2007 with a one-cup child tray (CPSC 12-232, 2012); this looks like an older umbrella model with no tray."
     },
-    "267841735251": {
+    "eb-4d4ceefd1b8f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -844,7 +844,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206695109739": {
+    "eb-b5c23dce13c2": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",

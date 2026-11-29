@@ -2,7 +2,7 @@
   "labeller": "blind AI review (Claude), title + one photo + CPSC data",
   "labelled_at": "2026-11-16T14:57:47.864Z",
   "labels": {
-    "267793491223": {
+    "eb-6e877ad28317": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -12,7 +12,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "117523592076": {
+    "eb-290d5e64e718": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -22,7 +22,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "800837030016": {
+    "eb-abf827e0b581": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -32,7 +32,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "197560677831": {
+    "eb-a3eadb8c13e2": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -42,7 +42,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "377568327669": {
+    "eb-9ea7332a6fbb": {
       "item": "product",
       "recall_ids": [
         "24340"
@@ -54,7 +54,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "257830153005": {
+    "eb-19c3602d2e87": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -64,7 +64,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "900078422416": {
+    "eb-0bdae634a889": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -74,7 +74,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "188830066652": {
+    "eb-c8b835c811af": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -84,7 +84,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "297985245081": {
+    "eb-f93ac239c25a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -94,7 +94,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307238082410": {
+    "eb-e4a0683d398f": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -104,7 +104,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "127541222693": {
+    "eb-48e2e7403bd0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -114,7 +114,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "198795066490": {
+    "eb-c834b9ee712d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -124,7 +124,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "880113349082": {
+    "eb-e32a27621750": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -134,7 +134,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "880059770382": {
+    "eb-203a75d3d328": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -144,7 +144,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "137935201305": {
+    "eb-fe7ef0b471de": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -154,7 +154,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206704031349": {
+    "eb-453d9d6f4f53": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -164,7 +164,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366808920630": {
+    "eb-ff92ec2a25b3": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -174,7 +174,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "117523993965": {
+    "eb-9ec6cf957d7f": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -184,7 +184,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307278342803": {
+    "eb-e88be9a81ba3": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -194,7 +194,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "206704019735": {
+    "eb-e9d051e8e65a": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -204,7 +204,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "137935196951": {
+    "eb-3941893407f7": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -214,7 +214,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "237152775723": {
+    "eb-c9c6c6dac730": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -224,7 +224,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "960183977524": {
+    "eb-8011c51bfb7a": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -234,7 +234,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "920144157846": {
+    "eb-004d8e0aeaa7": {
       "item": "clothing",
       "recall_ids": [],
       "recall_match": "no",
@@ -244,7 +244,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "407321578569": {
+    "eb-0bbc0a78343e": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -254,7 +254,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "335579675615": {
+    "eb-0d0ec3109818": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -264,7 +264,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147525150524": {
+    "eb-4f4c147a037a": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -274,7 +274,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "178244049790": {
+    "eb-d7a1989369e0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -284,7 +284,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307231637077": {
+    "eb-39fc7250aff2": {
       "item": "product",
       "recall_ids": [
         "24340"
@@ -296,7 +296,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "840110990897": {
+    "eb-c3f73683a1a1": {
       "item": "product",
       "recall_ids": [
         "25456",
@@ -309,7 +309,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "287483709943": {
+    "eb-3220c2f12d36": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -319,7 +319,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "395414153448": {
+    "eb-9517107468cf": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -329,7 +329,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "267819774385": {
+    "eb-6bc4934f1df6": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -339,7 +339,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "800782433997": {
+    "eb-7b1eaa9af5aa": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -349,7 +349,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "318593445945": {
+    "eb-1617baac4b3f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -359,7 +359,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "267815490133": {
+    "eb-beb170cfdffc": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -369,7 +369,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "198771804639": {
+    "eb-1bc1964913c4": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -379,7 +379,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860053015396": {
+    "eb-128627480b60": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -389,7 +389,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "147676395652": {
+    "eb-54267793aac6": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -399,7 +399,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860095964660": {
+    "eb-02a9afb5e02c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -409,7 +409,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366801681038": {
+    "eb-245e7c6b75e9": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -419,7 +419,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "900057407000": {
+    "eb-28ba1c12ec7c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -429,7 +429,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "860128996259": {
+    "eb-004565520879": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -439,7 +439,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "920143193770": {
+    "eb-d71433a11de0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -449,7 +449,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "307024489353": {
+    "eb-46bd2cdd877b": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -459,7 +459,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "168654444409": {
+    "eb-f1a70f4dd238": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -469,7 +469,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "960084293915": {
+    "eb-c685099eb722": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -479,7 +479,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "840132718873": {
+    "eb-a4779c6ac140": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -489,7 +489,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "257524550254": {
+    "eb-f548d996217e": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -499,7 +499,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "158254958174": {
+    "eb-f41f34ba383e": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -509,7 +509,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "287171391840": {
+    "eb-8ec5e8213bbb": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -519,7 +519,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "800210565920": {
+    "eb-5d143f2ab3a0": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -529,7 +529,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "366795010182": {
+    "eb-26d71392045b": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -539,7 +539,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "168489587260": {
+    "eb-24eb0b74f4d9": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -549,7 +549,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "820190358791": {
+    "eb-e971817b6c8f": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -559,7 +559,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "287499133500": {
+    "eb-8963900b449a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -569,7 +569,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "134578112458": {
+    "eb-8ac91e736689": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -579,7 +579,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "267718557219": {
+    "eb-2ef13fa38bea": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",

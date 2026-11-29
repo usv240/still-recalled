@@ -1,19 +1,19 @@
 {
  "pageKey": "ebay:preview:crib bumper",
- "url": "https://www.ebay.com/sch/i.html?_nkw=crib%20bumper",
+ "url": "link:removed",
  "site": "ebay",
  "scope": "crib bumper",
  "kind": "search",
  "total": 16,
  "order": 16,
  "results": {
-  "206692844694": {
-   "id": "206692844694",
+  "eb-495ef2e26f49": {
+   "id": "eb-495ef2e26f49",
    "listing": {
     "title": "Breathable Mesh Crib Liner Safer Bumper Twinkle Stars Cot Bed Padding White Grey",
     "price": "$17.99",
-    "image": "https://i.ebayimg.com/images/g/s~UAAeSwvH1q9L9v/s-l500.webp",
-    "url": "https://www.ebay.com/itm/206692844694"
+    "image": "photo:removed",
+    "url": "listing:eb-495ef2e26f49"
    },
    "level": "none",
    "kind": null,
@@ -31,13 +31,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 0
   },
-  "840105394290": {
-   "id": "840105394290",
+  "eb-9034a8e7b666": {
+   "id": "eb-9034a8e7b666",
    "listing": {
     "title": "Vintage kids Line Two by Two Noah's Ark Nursery &crib set. Cottagecure 90’s",
     "price": "$125.00",
-    "image": "https://i.ebayimg.com/images/g/H4QAAeSwu91q77Op/s-l500.webp",
-    "url": "https://www.ebay.com/itm/840105394290"
+    "image": "photo:removed",
+    "url": "listing:eb-9034a8e7b666"
    },
    "level": "possible",
    "kind": "banned",
@@ -64,13 +64,13 @@
    "question": "Hi, before I buy: does this set include padded crib bumpers? Could you list every piece that comes with it?",
    "order": 1
   },
-  "237157678916": {
-   "id": "237157678916",
+  "eb-777a6b2cf738": {
+   "id": "eb-777a6b2cf738",
    "listing": {
     "title": "Front Bumper Base V6 Without Pony Package Fits 05-09 MUSTANG 5157051",
     "price": "$585.00",
-    "image": "https://i.ebayimg.com/images/g/bbgAAeSwfOBq6Kzf/s-l500.webp",
-    "url": "https://www.ebay.com/itm/237157678916"
+    "image": "photo:removed",
+    "url": "listing:eb-777a6b2cf738"
    },
    "level": "none",
    "kind": null,
@@ -88,13 +88,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 2
   },
-  "286739743761": {
-   "id": "286739743761",
+  "eb-388f36df15bf": {
+   "id": "eb-388f36df15bf",
    "listing": {
     "title": "Breathable Baby Bumper For Slatted Cribs Soft, Comfortable, Safe, Reliable, Gray",
     "price": "$35.99",
-    "image": "https://i.ebayimg.com/images/g/FLIAAeSwYtxoiwSA/s-l500.webp",
-    "url": "https://www.ebay.com/itm/286739743761"
+    "image": "photo:removed",
+    "url": "listing:eb-388f36df15bf"
    },
    "level": "likely",
    "kind": "banned",
@@ -121,13 +121,13 @@
    "question": "Hi, before I buy: is this a padded bumper or a thin mesh liner? Could you send a photo of the label?",
    "order": 3
   },
-  "960080826099": {
-   "id": "960080826099",
+  "eb-91e99f2a24a7": {
+   "id": "eb-91e99f2a24a7",
    "listing": {
     "title": "American Girl Pleasant Company Bitty Baby Crib Bumper Pad For Doll Bed Teal",
     "price": "$25.00",
-    "image": "https://i.ebayimg.com/images/g/hAUAAeSwtKBq0~6o/s-l500.webp",
-    "url": "https://www.ebay.com/itm/960080826099"
+    "image": "photo:removed",
+    "url": "listing:eb-91e99f2a24a7"
    },
    "level": "none",
    "kind": null,
@@ -145,13 +145,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 4
   },
-  "336878150968": {
-   "id": "336878150968",
+  "eb-8e1e3f3a45b3": {
+   "id": "eb-8e1e3f3a45b3",
    "listing": {
     "title": "American Girl Bitty Baby Doll Blue/Cherry Crib Bumper Pad, Pleasant Company",
     "price": "$9.99",
-    "image": "https://i.ebayimg.com/images/g/bqcAAeSwnxtq6nz1/s-l500.webp",
-    "url": "https://www.ebay.com/itm/336878150968"
+    "image": "photo:removed",
+    "url": "listing:eb-8e1e3f3a45b3"
    },
    "level": "none",
    "kind": null,
@@ -169,13 +169,13 @@
    "checkedAt": "2026-11-15T05:09:35.250Z",
    "order": 5
   },
-  "840106182680": {
-   "id": "840106182680",
+  "eb-08571b0c3222": {
+   "id": "eb-08571b0c3222",
    "listing": {
     "title": "Vintage Winnie The Pooh Crib Padding 1994 Disney Cartoon Nursery Baby Bear",
     "price": "$68.00",
-    "image": "https://i.ebayimg.com/images/g/3DUAAeSwNTdq8Ai9/s-l500.webp",
-    "url": "https://www.ebay.com/itm/840106182680"
+    "image": "photo:removed",
+    "url": "listing:eb-08571b0c3222"
    },
    "level": "likely",
    "kind": "banned",
@@ -204,39 +204,39 @@
   }
  },
  "pending": {
-  "147662590928": {
+  "eb-c573b2463a7c": {
    "title": "Nojo nautical Blue baby Crib 4PC Set",
    "order": 7
   },
-  "127992496143": {
+  "eb-9c66d8a29e13": {
    "title": "Portable Baby Lounger Nest Newborn Infant Cushion Breathable Cotton White",
    "order": 8
   },
-  "840010792659": {
+  "eb-e05c535fa5e7": {
    "title": "Baby Nest Lounger With Activity Arch For Infant",
    "order": 9
   },
-  "298642577391": {
+  "eb-c35e3d94e283": {
    "title": "VaVaSoo Rocking Bassinet, Automatic Bedside Bassinet, Electric Baby Cradle",
    "order": 10
   },
-  "168612345070": {
+  "eb-cf4ec1eb0e39": {
    "title": "5 in 1 Portable Baby Nursery Center w/ Detachable Bassinet, Wheels & Carry Bag",
    "order": 11
   },
-  "407363105542": {
+  "eb-0842abfca22e": {
    "title": "Baby Lounger Pillow Sage Green Padded Nest With Ties Removable Pad Used",
    "order": 12
   },
-  "206669507013": {
+  "eb-11b6e7e99035": {
    "title": "Baby Lounger for 0-12 Months",
    "order": 13
   },
-  "800652948676": {
+  "eb-5982b91aae2b": {
    "title": "Pink Baby Lounger / Infant Nest with Carrying Case",
    "order": 14
   },
-  "800652944033": {
+  "eb-f896d62f1112": {
    "title": "White Padded Baby Lounger / Infant Support Nest with Carrying Case",
    "order": 15
   }

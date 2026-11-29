@@ -2,7 +2,7 @@
  "labeller": "AI reviewer (Claude, separate agents), 2026-11-25, title and photo for every listing",
  "what": "listings from the searches \"baby lounger\", \"baby nest\" and \"baby rocker sleeper\" that the word rules left open",
  "labels": {
-  "1071992811882340": {
+  "fb-d171a7a41c60": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -12,7 +12,7 @@
    "full_photo": false,
    "why": "padded lounger with raised sides"
   },
-  "1147937901514946": {
+  "fb-621f73985e4c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -22,7 +22,7 @@
    "full_photo": false,
    "why": "Boppy Newborn Lounger with its tag"
   },
-  "2435322067001109": {
+  "fb-fd5dac71a60c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -32,7 +32,7 @@
    "full_photo": false,
    "why": "boxed Momcozy baby lounger"
   },
-  "1583960070072283": {
+  "fb-da75c83a49df": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -42,7 +42,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "1427035589561439": {
+  "fb-e23f400435e2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -52,7 +52,7 @@
    "full_photo": false,
    "why": "Snuggle Me lounger in retail packaging"
   },
-  "1907989456845101": {
+  "fb-290a440dd80a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -62,7 +62,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "27587623670864730": {
+  "fb-3c2f38441d6a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -72,7 +72,7 @@
    "full_photo": false,
    "why": "padded nest with side bolsters and wrap"
   },
-  "1462937271704675": {
+  "fb-f133dc21d702": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -82,7 +82,7 @@
    "full_photo": false,
    "why": "handmade fabric baby nest"
   },
-  "1846277093483397": {
+  "fb-ed09c617fd22": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -92,7 +92,7 @@
    "full_photo": false,
    "why": "padded nest with side bolsters and wrap"
   },
-  "1906399636994301": {
+  "fb-a4725ae554d0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -102,7 +102,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker seat"
   },
-  "1077184244968820": {
+  "fb-2fdf45c63110": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -112,7 +112,7 @@
    "full_photo": true,
    "why": "sling in padded rim on powered base; glider or sleeper"
   },
-  "1961485954563579": {
+  "fb-85436f1a35df": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -122,7 +122,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1375661767706930": {
+  "fb-fc48fb9964f8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -132,7 +132,7 @@
    "full_photo": false,
    "why": "swing rocker seat"
   },
-  "1584787860314895": {
+  "fb-43df35faf291": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -142,7 +142,7 @@
    "full_photo": false,
    "why": "play yard with bassinet"
   },
-  "1159083423345176": {
+  "fb-25821b901d7f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -152,7 +152,7 @@
    "full_photo": false,
    "why": "electric bedside bassinet"
   },
-  "1172314759069260": {
+  "fb-5c7940fe51a7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -162,7 +162,7 @@
    "full_photo": true,
    "why": "rocker seat with harness"
   },
-  "1807218120318044": {
+  "fb-8e78a06bfc1a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -172,7 +172,7 @@
    "full_photo": false,
    "why": "bouncer rocker seat, store screenshot"
   },
-  "1671305171167359": {
+  "fb-8e18098dc380": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -182,7 +182,7 @@
    "full_photo": false,
    "why": "walker, swing and rocker lot"
   },
-  "1593559792571397": {
+  "fb-6e141206c123": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -192,7 +192,7 @@
    "full_photo": false,
    "why": "bedside bassinet, store screenshot"
   },
-  "1445541560968819": {
+  "fb-2a554b3e7ef8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -202,7 +202,7 @@
    "full_photo": true,
    "why": "rocker seat with net canopy"
   },
-  "1132103042885882": {
+  "fb-c3ef817eb5e6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -212,7 +212,7 @@
    "full_photo": false,
    "why": "rocker seat with toy bar"
   },
-  "1190482889979006": {
+  "fb-1a0f1d0b770d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -222,7 +222,7 @@
    "full_photo": false,
    "why": "moses basket on rocking stand"
   },
-  "1102816582761090": {
+  "fb-14995f1d73b8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -232,7 +232,7 @@
    "full_photo": false,
    "why": "bassinet on stand with mobile"
   },
-  "2447028815794691": {
+  "fb-ad7765251e03": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -242,7 +242,7 @@
    "full_photo": false,
    "why": "cradle swing"
   },
-  "1723100428803185": {
+  "fb-8ac25bc5cdff": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -252,7 +252,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "1007993378301987": {
+  "fb-768436c6f8b1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -262,7 +262,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "1874174120434721": {
+  "fb-722f9abede33": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -272,7 +272,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1794913221500787": {
+  "fb-fcba9dd6ffe2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -282,7 +282,7 @@
    "full_photo": false,
    "why": "nest lounger with bolster sides"
   },
-  "1049281384533543": {
+  "fb-9d3589796d26": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -292,7 +292,7 @@
    "full_photo": true,
    "why": "rocker seat with harness, toy bar and canopy"
   },
-  "1353427630338249": {
+  "fb-86e142acc2ea": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -302,7 +302,7 @@
    "full_photo": true,
    "why": "bouncer rocker seat with flat pad"
   },
-  "1569396287784955": {
+  "fb-7b99c745d1c9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -312,7 +312,7 @@
    "full_photo": true,
    "why": "swing seat and swing base"
   },
-  "1809358933688596": {
+  "fb-e5ad34f2a1ca": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -322,7 +322,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "29256049827351552": {
+  "fb-9db27f7d853c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -332,7 +332,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "2002448937096762": {
+  "fb-23e8aff62218": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -342,7 +342,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1487699483281070": {
+  "fb-08b06c99ad0a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -352,7 +352,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1515036770446546": {
+  "fb-0889aafc0a3e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -362,7 +362,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "3893295367500989": {
+  "fb-8603701362e3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -372,7 +372,7 @@
    "full_photo": true,
    "why": "rocking bassinet, flat floor, mesh sides"
   },
-  "27160310673623730": {
+  "fb-ec0b5966383e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -382,7 +382,7 @@
    "full_photo": false,
    "why": "electric swing with canopy"
   },
-  "4102911343337822": {
+  "fb-19e3a80e3f25": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -392,7 +392,7 @@
    "full_photo": true,
    "why": "rocker seat on rocking frame"
   },
-  "1793711875199310": {
+  "fb-32fc5f52404f": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -402,7 +402,7 @@
    "full_photo": true,
    "why": "close-up only; matches gray-mint rocker seat design"
   },
-  "1585118663632896": {
+  "fb-65f5332190f3": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -412,7 +412,7 @@
    "full_photo": true,
    "why": "deep sling between rails, hard headrest, auto-rock unit on leg"
   },
-  "966581306386163": {
+  "fb-e92af61ba313": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -422,7 +422,7 @@
    "full_photo": false,
    "why": "boxed baby swing"
   },
-  "2379034166199809": {
+  "fb-7dd064f9b015": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -432,7 +432,7 @@
    "full_photo": true,
    "why": "bouncer with flat seat pad and toy bar"
   },
-  "1079739821495222": {
+  "fb-2b49f7297e79": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -442,7 +442,7 @@
    "full_photo": true,
    "why": "baby nest with bolster sides"
   },
-  "2868019396896452": {
+  "fb-a5341e960efc": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -452,7 +452,7 @@
    "full_photo": true,
    "why": "round play nest with toy arches"
   },
-  "1901516590828216": {
+  "fb-c5270bcea0ea": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -462,7 +462,7 @@
    "full_photo": false,
    "why": "rocking back support for adult"
   },
-  "1662050192208575": {
+  "fb-1ae3a7eed72c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -472,7 +472,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "2892322707817328": {
+  "fb-df6ca3ee5775": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -482,7 +482,7 @@
    "full_photo": true,
    "why": "deep mesh-sided seat on legs; lounger seat or swing rocker"
   },
-  "2128576154448117": {
+  "fb-1a0e0efd9cbc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -492,7 +492,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1695795078327256": {
+  "fb-1622e3f9dcd8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -502,7 +502,7 @@
    "full_photo": false,
    "why": "cradle swing"
   },
-  "1467371545219051": {
+  "fb-13c6707c73fb": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -512,7 +512,7 @@
    "full_photo": true,
    "why": "swing or bouncer seat with toy bar"
   },
-  "1347590373589225": {
+  "fb-8e9a6718d0bb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -522,7 +522,7 @@
    "full_photo": true,
    "why": "round seat on rocking base"
   },
-  "2537364106676397": {
+  "fb-ecbc1ecfe1c6": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -532,7 +532,7 @@
    "full_photo": true,
    "why": "deep sling between side rails, rigid head end, tube legs"
   },
-  "906152985859497": {
+  "fb-ad8eb790b2ce": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -542,7 +542,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1740114931110333": {
+  "fb-0fd3a20b037c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -552,7 +552,7 @@
    "full_photo": false,
    "why": "bouncer rocker with toy bar"
   },
-  "1056495730147983": {
+  "fb-c734d02a1f12": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -562,7 +562,7 @@
    "full_photo": false,
    "why": "rocker napper"
   },
-  "4505483653112087": {
+  "fb-98dbb0756acf": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -572,7 +572,7 @@
    "full_photo": true,
    "why": "close-up padded seat with head pillow; frame not visible"
   },
-  "1144104611704815": {
+  "fb-9585697ae708": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -582,7 +582,7 @@
    "full_photo": false,
    "why": "two rocker seats"
   },
-  "29540849335508665": {
+  "fb-dc1459093f42": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -592,7 +592,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1681249623332296": {
+  "fb-78304b8baa31": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -602,7 +602,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "2215408512653238": {
+  "fb-8316b0e37670": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -612,7 +612,7 @@
    "full_photo": true,
    "why": "padded baby bed, raised sides, net canopy"
   },
-  "1154844140320234": {
+  "fb-d15bca1c826a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -622,7 +622,7 @@
    "full_photo": false,
    "why": "folding saucer chair"
   },
-  "4632914143700240": {
+  "fb-dcf3cac72ae0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -632,7 +632,7 @@
    "full_photo": true,
    "why": "folded in-bed sleeper; only quilted cover visible"
   },
-  "1631337161766423": {
+  "fb-fab5dedfe2f0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -642,7 +642,7 @@
    "full_photo": false,
    "why": "rocker seat with wooden rails"
   },
-  "1754754682876214": {
+  "fb-e72340e749f6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -652,7 +652,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2095867011048703": {
+  "fb-421bc37688a8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -662,7 +662,7 @@
    "full_photo": false,
    "why": "glider swing"
   },
-  "1666237178506812": {
+  "fb-391f411697b9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -672,7 +672,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "1634297290928154": {
+  "fb-fcd488871079": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -682,7 +682,7 @@
    "full_photo": false,
    "why": "cradle swing"
   },
-  "1487675143271248": {
+  "fb-9134db8353ff": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -692,7 +692,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1833729487780122": {
+  "fb-0255cfa07d1f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -702,7 +702,7 @@
    "full_photo": true,
    "why": "rocker seat on rocking legs"
   },
-  "4381621322092058": {
+  "fb-5624c1db8601": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -712,7 +712,7 @@
    "full_photo": false,
    "why": "rocker seat with head support"
   },
-  "871706165661300": {
+  "fb-a814bedf3aca": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -722,7 +722,7 @@
    "full_photo": false,
    "why": "wooden rocking cradle"
   },
-  "1760197455217240": {
+  "fb-c0094922b205": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -732,7 +732,7 @@
    "full_photo": true,
    "why": "swing or rocker seat, base not visible"
   },
-  "1506204571371339": {
+  "fb-92cf7c9d00f8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -742,7 +742,7 @@
    "full_photo": false,
    "why": "bouncer rocker seat"
   },
-  "1352177333135910": {
+  "fb-e44cc231e095": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -752,7 +752,7 @@
    "full_photo": false,
    "why": "swing seat with motor arm"
   },
-  "1524690529343572": {
+  "fb-fcf1f7307e27": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -762,7 +762,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "3208006359392321": {
+  "fb-da1023e560c6": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -772,7 +772,7 @@
    "full_photo": true,
    "why": "deep sling between rails, hard headrest, puppy insert"
   },
-  "2056167585012904": {
+  "fb-b4e5cc1ffa79": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -782,7 +782,7 @@
    "full_photo": true,
    "why": "rocker or bouncer seat, frame barely visible"
   },
-  "40026290206985633": {
+  "fb-9112fe31e9f9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -792,7 +792,7 @@
    "full_photo": false,
    "why": "boxed portable baby lounger"
   },
-  "1477082157771181": {
+  "fb-c9db04b7ccb8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -802,7 +802,7 @@
    "full_photo": false,
    "why": "padded lounger plus freezer trays"
   },
-  "3953765514763111": {
+  "fb-c2174895f1b5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -812,7 +812,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1644278897274031": {
+  "fb-265cb8b21cb2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -822,7 +822,7 @@
    "full_photo": false,
    "why": "baby nest, stock photo"
   },
-  "1070629599324254": {
+  "fb-1a97bf49f6f6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -832,7 +832,7 @@
    "full_photo": false,
    "why": "boxed bouncer"
   },
-  "2095264005208387": {
+  "fb-ea860b8b9beb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -842,7 +842,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "1778110036571578": {
+  "fb-a6fd033e7811": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -852,7 +852,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "25926143327062391": {
+  "fb-2290cbc45ae3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -862,7 +862,7 @@
    "full_photo": true,
    "why": "in-bed sleeper with mesh walls"
   },
-  "1101330946140762": {
+  "fb-1fae19810634": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -872,7 +872,7 @@
    "full_photo": false,
    "why": "padded nest with bolsters and wrap"
   },
-  "2615902842268122": {
+  "fb-4fb18797c4c4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -882,7 +882,7 @@
    "full_photo": false,
    "why": "packaged baby dock nest"
   },
-  "1804835120517109": {
+  "fb-83a6a442e656": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -892,7 +892,7 @@
    "full_photo": true,
    "why": "in-bed sleeper with mesh walls"
   },
-  "1858237781838085": {
+  "fb-58e28eabb017": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -902,7 +902,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1297904075837542": {
+  "fb-72daed881dd7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -912,7 +912,7 @@
    "full_photo": false,
    "why": "plush rocking animals"
   },
-  "1155707126930014": {
+  "fb-c63ac0008459": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -922,7 +922,7 @@
    "full_photo": false,
    "why": "rocker seat with head support"
   },
-  "1834397511229797": {
+  "fb-cc28a8d95767": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -932,7 +932,7 @@
    "full_photo": true,
    "why": "swing or bouncer seat, lamb insert, shoulder harness"
   },
-  "1464548229218915": {
+  "fb-e74d5cf23960": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -942,7 +942,7 @@
    "full_photo": false,
    "why": "rocker seat with wooden rails"
   },
-  "1050165194735974": {
+  "fb-1572915b329e": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -952,7 +952,7 @@
    "full_photo": true,
    "why": "rocker napper used as storage"
   },
-  "2008046249863634": {
+  "fb-baca66732800": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -962,7 +962,7 @@
    "full_photo": false,
    "why": "rocker seat on rocking legs"
   },
-  "1844593966716716": {
+  "fb-863540d6e362": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -972,7 +972,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1440781058251755": {
+  "fb-a574b316ef53": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -982,7 +982,7 @@
    "full_photo": true,
    "why": "sling seat on rocker hoop with toy bar; sleeper or seat"
   },
-  "1384268503669188": {
+  "fb-3e8f059fda62": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -992,7 +992,7 @@
    "full_photo": false,
    "why": "portable swing"
   },
-  "1116805221118438": {
+  "fb-3c135be42521": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1002,7 +1002,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1135624966045381": {
+  "fb-897348e1b93c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1012,7 +1012,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1184383660582745": {
+  "fb-d11e940156c9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1022,7 +1022,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "1034250763028920": {
+  "fb-6adb27cd5f50": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1032,7 +1032,7 @@
    "full_photo": false,
    "why": "mamaRoo swing"
   },
-  "2550177198820143": {
+  "fb-ec9c1f16b3c8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1042,7 +1042,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "2364109391049272": {
+  "fb-fa17bff323f9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1052,7 +1052,7 @@
    "full_photo": false,
    "why": "lounger, store screenshot"
   },
-  "1649685506505599": {
+  "fb-967eb518818a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1062,7 +1062,7 @@
    "full_photo": false,
    "why": "lounger, stock photo"
   },
-  "1545301437247516": {
+  "fb-8b876f49cfaf": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1072,7 +1072,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "1463419312562126": {
+  "fb-74fd450fd486": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1082,7 +1082,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "29344543401806361": {
+  "fb-1d40defdd0fe": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1092,7 +1092,7 @@
    "full_photo": false,
    "why": "baby dock nest with packaging"
   },
-  "1465167449124702": {
+  "fb-cd2e9839e241": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1102,7 +1102,7 @@
    "full_photo": false,
    "why": "boxed mesh bather"
   },
-  "1322481746352066": {
+  "fb-2c75f1bc6c15": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -1112,7 +1112,7 @@
    "full_photo": true,
    "why": "deep cradle with canopy and harness; frame not visible"
   },
-  "1471897171736072": {
+  "fb-a213dac57f4b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1122,7 +1122,7 @@
    "full_photo": false,
    "why": "mesh bath support"
   },
-  "1109103841772093": {
+  "fb-f98c53223573": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1132,7 +1132,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1639785164471463": {
+  "fb-acba078741c1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1142,7 +1142,7 @@
    "full_photo": false,
    "why": "rocker seat with wooden rails"
   },
-  "1127012469705773": {
+  "fb-8f569f2e34b8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1152,7 +1152,7 @@
    "full_photo": true,
    "why": "electric swing seat with toy bar"
   },
-  "1858210095318644": {
+  "fb-f1fc4cb086d2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1162,7 +1162,7 @@
    "full_photo": false,
    "why": "swing, rocker and bassinet set"
   },
-  "1721112536104407": {
+  "fb-52ccd0ff9556": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1172,7 +1172,7 @@
    "full_photo": false,
    "why": "wooden cradle"
   },
-  "1438476453822535": {
+  "fb-f6ff1c67b070": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1182,7 +1182,7 @@
    "full_photo": false,
    "why": "boxed Snuggle Nest in-bed sleeper"
   },
-  "2229615641018036": {
+  "fb-5216556dcab7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1192,7 +1192,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "1828993258129031": {
+  "fb-a1efb25d2969": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1202,7 +1202,7 @@
    "full_photo": false,
    "why": "electric swing with canopy"
   },
-  "1441879094711084": {
+  "fb-076060aedf6b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1212,7 +1212,7 @@
    "full_photo": false,
    "why": "boxed bouncer rocker"
   },
-  "1825056802170431": {
+  "fb-4ce8afe578b5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1222,7 +1222,7 @@
    "full_photo": false,
    "why": "wooden rocker seat"
   },
-  "1143128524980986": {
+  "fb-2ff44017e681": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1232,7 +1232,7 @@
    "full_photo": false,
    "why": "swing seat with net"
   },
-  "1556542876232192": {
+  "fb-821a614e6fdd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1242,7 +1242,7 @@
    "full_photo": false,
    "why": "several baby swings"
   },
-  "1879790492994915": {
+  "fb-ab2f00fd8603": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -1252,7 +1252,7 @@
    "full_photo": false,
    "why": "toddler seat with tray"
   },
-  "4534745676842098": {
+  "fb-e1f8b0a559ca": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1262,7 +1262,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "2298420557366434": {
+  "fb-8d06e37d21c0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1272,7 +1272,7 @@
    "full_photo": false,
    "why": "curved padded lounger"
   },
-  "1048288477529463": {
+  "fb-8e7c3033b938": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1282,7 +1282,7 @@
    "full_photo": false,
    "why": "play gym with arches"
   },
-  "28586121847734087": {
+  "fb-d56ac7535dfd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1292,7 +1292,7 @@
    "full_photo": false,
    "why": "lounger, store screenshot"
   },
-  "2788406244892827": {
+  "fb-7d468f23aaf3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -1302,7 +1302,7 @@
    "full_photo": false,
    "why": "packaged Cozy Nest lounger, product itself not visible"
   },
-  "1690313999370938": {
+  "fb-5dee056a62ab": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1312,7 +1312,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1493629842625215": {
+  "fb-0d23ea21fa0b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1322,7 +1322,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1122401693853416": {
+  "fb-0ad5be8c5ffd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1332,7 +1332,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1865838398188383": {
+  "fb-f0feb6e30a69": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1342,7 +1342,7 @@
    "full_photo": false,
    "why": "wicker rocking bassinet"
   },
-  "28905162832507771": {
+  "fb-3f8713a426d9": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -1352,7 +1352,7 @@
    "full_photo": true,
    "why": "bouncer seat, flat fabric"
   },
-  "1588742212471037": {
+  "fb-aabdd11273ef": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1362,7 +1362,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1556720772757718": {
+  "fb-2577e0b7432a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1372,7 +1372,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "2437085110100888": {
+  "fb-57c637e5cd1a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1382,7 +1382,7 @@
    "full_photo": true,
    "why": "rocker seat on round base"
   },
-  "3855271561277798": {
+  "fb-dd8d820cf3f1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1392,7 +1392,7 @@
    "full_photo": false,
    "why": "packaged classic lounger"
   },
-  "1638701714486572": {
+  "fb-5da84ae5d040": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1402,7 +1402,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1138256715380202": {
+  "fb-cdc7ae07ed85": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1412,7 +1412,7 @@
    "full_photo": true,
    "why": "packaged baby nest, label shows it"
   },
-  "1781997646403822": {
+  "fb-666b5f9acf73": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1422,7 +1422,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "865451106616014": {
+  "fb-88d117ecaaf1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1432,7 +1432,7 @@
    "full_photo": false,
    "why": "bouncer seat on stand"
   },
-  "28611843031781722": {
+  "fb-900667fb6544": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1442,7 +1442,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1136815358839887": {
+  "fb-b3b632a0848a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1452,7 +1452,7 @@
    "full_photo": true,
    "why": "pod with bolster sides"
   },
-  "1175336654846313": {
+  "fb-9ab961746974": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1462,7 +1462,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "2284208755677354": {
+  "fb-4ad1596507a1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1472,7 +1472,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "1363537421851428": {
+  "fb-1c168baa1a4f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1482,7 +1482,7 @@
    "full_photo": false,
    "why": "photo prop nest and wool"
   },
-  "1187350963786492": {
+  "fb-ea2ada237f44": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1492,7 +1492,7 @@
    "full_photo": false,
    "why": "plush rocking toy"
   },
-  "1102895099043469": {
+  "fb-f380073c60b2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1502,7 +1502,7 @@
    "full_photo": false,
    "why": "wooden rocker chair"
   },
-  "1616360106151461": {
+  "fb-7bdf15b5bde6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1512,7 +1512,7 @@
    "full_photo": false,
    "why": "bassinet, swing and rocker"
   },
-  "28690648500587839": {
+  "fb-cc5fbf2e111c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1522,7 +1522,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "30461223746810824": {
+  "fb-0e10e6f273e7": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -1532,7 +1532,7 @@
    "full_photo": true,
    "why": "rocker seat in plastic shell"
   },
-  "2039571660245920": {
+  "fb-3560db6e173f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1542,7 +1542,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1031450833311096": {
+  "fb-ec8c0924ea81": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1552,7 +1552,7 @@
    "full_photo": false,
    "why": "wooden cradle"
   },
-  "2236879960229826": {
+  "fb-63826f874d2f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1562,7 +1562,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1972005086768504": {
+  "fb-8345060cf964": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1572,7 +1572,7 @@
    "full_photo": true,
    "why": "gliding swing bassinet"
   },
-  "1670598864689042": {
+  "fb-e4184a1a7b32": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1582,7 +1582,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1576571487139090": {
+  "fb-43613cbd3494": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1592,7 +1592,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "1799979811263156": {
+  "fb-395f9179a78d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1602,7 +1602,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1311897954035692": {
+  "fb-15a52f56da0f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1612,7 +1612,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "1075749195450003": {
+  "fb-b43201daeb20": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1622,7 +1622,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "3055067178175344": {
+  "fb-cd1825a6bfd2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1632,7 +1632,7 @@
    "full_photo": false,
    "why": "electric swing, store screenshot"
   },
-  "1133469372878195": {
+  "fb-4e72d5976f26": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1642,7 +1642,7 @@
    "full_photo": false,
    "why": "kids couch"
   },
-  "1650000936683130": {
+  "fb-c5b2a71e85fa": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1652,7 +1652,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "1750268682676062": {
+  "fb-5d5573b4b6ec": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1662,7 +1662,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "2168624073740548": {
+  "fb-f2ad40437e4a": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -1672,7 +1672,7 @@
    "full_photo": false,
    "why": "pop-up baby dome with nursing pillow"
   },
-  "1098378859656650": {
+  "fb-e35ba3f1548d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1682,7 +1682,7 @@
    "full_photo": false,
    "why": "Cocoonababy foam nest pod"
   },
-  "2908251642843955": {
+  "fb-cbe63be71ea6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1692,7 +1692,7 @@
    "full_photo": false,
    "why": "mesh bather"
   },
-  "1110154798497524": {
+  "fb-e1247d536334": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1702,7 +1702,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1792954088386165": {
+  "fb-348c5e039b01": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1712,7 +1712,7 @@
    "full_photo": false,
    "why": "rocking device and bed feet"
   },
-  "2575829326195384": {
+  "fb-15859d476533": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1722,7 +1722,7 @@
    "full_photo": false,
    "why": "rocker seat with harness"
   },
-  "1011332885354773": {
+  "fb-8aed52179fe0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1732,7 +1732,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "2274897919954594": {
+  "fb-c10282176d49": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1742,7 +1742,7 @@
    "full_photo": false,
    "why": "rocker seat, folded"
   },
-  "1521765443107556": {
+  "fb-6a4991fa5adc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1752,7 +1752,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "4488709624687196": {
+  "fb-fe00eb482d15": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1762,7 +1762,7 @@
    "full_photo": true,
    "why": "box reads Moonlight Rocking Sleeper, pictures baby in sleeper"
   },
-  "1175654644713964": {
+  "fb-f57888539a0a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1772,7 +1772,7 @@
    "full_photo": false,
    "why": "portable swing, stock photo"
   },
-  "1706663058033883": {
+  "fb-7904ead5a1e0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1782,7 +1782,7 @@
    "full_photo": false,
    "why": "adult glider chair"
   },
-  "4729836540670637": {
+  "fb-0dff0f37630d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1792,7 +1792,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "2569474400191174": {
+  "fb-a02c5dccde43": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1802,7 +1802,7 @@
    "full_photo": true,
    "why": "bouncer seat on stand"
   },
-  "1729817955174478": {
+  "fb-93b9fb3f54f7": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -1812,7 +1812,7 @@
    "full_photo": true,
    "why": "two folding bassinets with canopies"
   },
-  "1449969530628358": {
+  "fb-a05b665ebe57": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1822,7 +1822,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "1453357420082917": {
+  "fb-b34ab0bf642d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1832,7 +1832,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "2173101373418182": {
+  "fb-9e3daf232c38": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1842,7 +1842,7 @@
    "full_photo": false,
    "why": "glider bassinet swing"
   },
-  "1799723841311755": {
+  "fb-cd5557164bc6": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -1852,7 +1852,7 @@
    "full_photo": false,
    "why": "Snuggle Nest in-bed sleeper, screenshot"
   },
-  "2038131883771500": {
+  "fb-280016b11b59": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -1862,7 +1862,7 @@
    "full_photo": true,
    "why": "close-up; in-bed sleeper end with mesh rim"
   },
-  "1157287883292682": {
+  "fb-f90116c14407": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1872,7 +1872,7 @@
    "full_photo": false,
    "why": "rocker seat with toy bar"
   },
-  "27924108623949298": {
+  "fb-a6f39ccb5d86": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1882,7 +1882,7 @@
    "full_photo": false,
    "why": "bouncer rocker, stock photo"
   },
-  "1130456333173463": {
+  "fb-0d5110369856": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1892,7 +1892,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1437234299470078": {
+  "fb-abb2f14dbf9e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1902,7 +1902,7 @@
    "full_photo": false,
    "why": "rocking back support for adult"
   },
-  "1280589834252518": {
+  "fb-509012bcc2ea": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1912,7 +1912,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1088671507502060": {
+  "fb-ddbea0ccf1ff": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1922,7 +1922,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "1773191643646551": {
+  "fb-cfb4b7359fd0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1932,7 +1932,7 @@
    "full_photo": false,
    "why": "portable swing"
   },
-  "1064609159841738": {
+  "fb-316b72292176": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1942,7 +1942,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "3030285787162233": {
+  "fb-5e666bd1721b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1952,7 +1952,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "2158610215067963": {
+  "fb-3be475c116ac": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1962,7 +1962,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1005787439014912": {
+  "fb-c00efa9def7f": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -1972,7 +1972,7 @@
    "full_photo": true,
    "why": "deep sling between rails on rocker hoop; toy bar"
   },
-  "2057091592345520": {
+  "fb-265409028754": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1982,7 +1982,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1679087727348247": {
+  "fb-830adbb14015": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -1992,7 +1992,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1746092676458755": {
+  "fb-6b1b93ba84ce": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2002,7 +2002,7 @@
    "full_photo": false,
    "why": "adult glider chair"
   },
-  "1571902684744518": {
+  "fb-8255987810d9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2012,7 +2012,7 @@
    "full_photo": false,
    "why": "baby nest with raised sides"
   },
-  "1143987841887375": {
+  "fb-7f35de08eb33": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2022,7 +2022,7 @@
    "full_photo": false,
    "why": "packaged baby lounger"
   },
-  "1027128057023879": {
+  "fb-6371d9484c61": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2032,7 +2032,7 @@
    "full_photo": false,
    "why": "plush animal floor seat"
   },
-  "1609615151203841": {
+  "fb-15cdd971d594": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2042,7 +2042,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "1830204028124046": {
+  "fb-cbcbcf076d40": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2052,7 +2052,7 @@
    "full_photo": false,
    "why": "baby nest with bolster ring"
   },
-  "1174020198530720": {
+  "fb-42ef2a416a39": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2062,7 +2062,7 @@
    "full_photo": false,
    "why": "rocker seat with wooden rails"
   },
-  "1173547755623740": {
+  "fb-f0fe76840f0e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2072,7 +2072,7 @@
    "full_photo": false,
    "why": "wooden cradle"
   },
-  "1053383144382699": {
+  "fb-8d4ea795dbd4": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2082,7 +2082,7 @@
    "full_photo": true,
    "why": "rocker bassinet napper"
   },
-  "3309399642783600": {
+  "fb-82fa0da1ab4d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2092,7 +2092,7 @@
    "full_photo": false,
    "why": "rocker seat with head support"
   },
-  "1035817832875622": {
+  "fb-b5e2942d488b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2102,7 +2102,7 @@
    "full_photo": false,
    "why": "hands-free rocking device"
   },
-  "1889646145414418": {
+  "fb-5af8abb160e3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2112,7 +2112,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "895020880267738": {
+  "fb-0554004dc400": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2122,7 +2122,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "914700091711354": {
+  "fb-d41a7e795909": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2132,7 +2132,7 @@
    "full_photo": false,
    "why": "electric rocker seat"
   },
-  "1096853282889461": {
+  "fb-834cf28ca18b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2142,7 +2142,7 @@
    "full_photo": false,
    "why": "mamaRoo swing"
   },
-  "922859817111351": {
+  "fb-cc7acd180df6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2152,7 +2152,7 @@
    "full_photo": false,
    "why": "rocker seat, wooden-look frame"
   },
-  "1463123332617566": {
+  "fb-9c7cd49f29f2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2162,7 +2162,7 @@
    "full_photo": false,
    "why": "glider swing"
   },
-  "2027856614398141": {
+  "fb-ff879d57e673": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2172,7 +2172,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "1625917958741849": {
+  "fb-069f86d5b4cb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2182,7 +2182,7 @@
    "full_photo": false,
    "why": "glider swing"
   },
-  "2014419782555914": {
+  "fb-39d2556191e1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2192,7 +2192,7 @@
    "full_photo": true,
    "why": "padded lounger with raised sides"
   },
-  "2034695503844043": {
+  "fb-7a87904c8dd3": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2202,7 +2202,7 @@
    "full_photo": true,
    "why": "rocker or swing seat pad"
   },
-  "1912935946730589": {
+  "fb-6fe683dfd647": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2212,7 +2212,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1976621346364834": {
+  "fb-fd6fbba11cea": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2222,7 +2222,7 @@
    "full_photo": true,
    "why": "rolled bolster lounger in carry bag"
   },
-  "990046083692080": {
+  "fb-c534560d607d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2232,7 +2232,7 @@
    "full_photo": false,
    "why": "bouncer, stock photo"
   },
-  "29112664951729593": {
+  "fb-b3ef9436df2f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2242,7 +2242,7 @@
    "full_photo": false,
    "why": "rocker seat, stock photo"
   },
-  "27607007902293869": {
+  "fb-fe9bf3b93bae": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2252,7 +2252,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1154024830335593": {
+  "fb-84b7e78e4ea1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2262,7 +2262,7 @@
    "full_photo": false,
    "why": "mamaRoo swing"
   },
-  "1098686476425368": {
+  "fb-5e111f7a5a1a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2272,7 +2272,7 @@
    "full_photo": false,
    "why": "wooden rocker seat"
   },
-  "1341638108166440": {
+  "fb-85efec52f286": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2282,7 +2282,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1611494567321558": {
+  "fb-aa1da5fee5e3": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2292,7 +2292,7 @@
    "full_photo": true,
    "why": "rocking bassinet with mesh sides"
   },
-  "874787618682290": {
+  "fb-f5f8b1adf3e2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2302,7 +2302,7 @@
    "full_photo": false,
    "why": "rocker seat with toy bar"
   },
-  "27987113264249613": {
+  "fb-b9b6bbc9e52c": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2312,7 +2312,7 @@
    "full_photo": false,
    "why": "rocker seat in plastic shell"
   },
-  "2529953614161471": {
+  "fb-6ee82215cde4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2322,7 +2322,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1846236579846852": {
+  "fb-f468026c94d7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2332,7 +2332,7 @@
    "full_photo": false,
    "why": "bouncer rocker"
   },
-  "1092912913370021": {
+  "fb-bcf6e0728361": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2342,7 +2342,7 @@
    "full_photo": false,
    "why": "rocker swing"
   },
-  "1119080977592400": {
+  "fb-0107e9bd2bce": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2352,7 +2352,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1501505541721836": {
+  "fb-e5c70f8f9ac8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2362,7 +2362,7 @@
    "full_photo": false,
    "why": "rocker napper"
   },
-  "2631438363950522": {
+  "fb-54c452157325": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2372,7 +2372,7 @@
    "full_photo": false,
    "why": "kids floor pillow lounger"
   },
-  "2160619908223872": {
+  "fb-3bd84a111e92": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2382,7 +2382,7 @@
    "full_photo": false,
    "why": "baby nest with bolster sides"
   },
-  "1802045784269148": {
+  "fb-225a40b4dd70": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -2392,7 +2392,7 @@
    "full_photo": true,
    "why": "in-bed sleeper with walls and canopy"
   },
-  "2203655990209751": {
+  "fb-126234acacfb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2402,7 +2402,7 @@
    "full_photo": false,
    "why": "wearable sleep sack"
   },
-  "4049503858514504": {
+  "fb-d46b5fa90c0e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2412,7 +2412,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "1909872290375020": {
+  "fb-394404afcb98": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2422,7 +2422,7 @@
    "full_photo": false,
    "why": "electric swing with canopy"
   },
-  "1103770372664161": {
+  "fb-2713dcddcdc3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2432,7 +2432,7 @@
    "full_photo": false,
    "why": "rocking bedside bassinet"
   },
-  "1712509170204761": {
+  "fb-c93ca268188a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2442,7 +2442,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "936981962425612": {
+  "fb-2937b65e4ee7": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2452,7 +2452,7 @@
    "full_photo": true,
    "why": "electric swing seat under net"
   },
-  "1467068762225489": {
+  "fb-53ecbfd3804f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2462,7 +2462,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "2826161497785411": {
+  "fb-bf1c74ee9f2f": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2472,7 +2472,7 @@
    "full_photo": true,
    "why": "rocker seat pad on plastic frame"
   },
-  "1681739453550105": {
+  "fb-156f05087d39": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2482,7 +2482,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "1092970889887267": {
+  "fb-4a7f5ff8eba6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2492,7 +2492,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "2635221266938932": {
+  "fb-24cdfe9cead7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2502,7 +2502,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2706794319715650": {
+  "fb-473aaa74c4ec": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2512,7 +2512,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1139053589117165": {
+  "fb-2bb64448ddbc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2522,7 +2522,7 @@
    "full_photo": false,
    "why": "pop-up baby dome"
   },
-  "1688349052894201": {
+  "fb-e3821b4c2a15": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2532,7 +2532,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "1412004357692791": {
+  "fb-4c7c4817a645": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2542,7 +2542,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "1109698611678086": {
+  "fb-3746f936a88e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2552,7 +2552,7 @@
    "full_photo": false,
    "why": "plush swan rocker"
   },
-  "961431407051302": {
+  "fb-40ea99491a67": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2562,7 +2562,7 @@
    "full_photo": false,
    "why": "DockATot pod with bolster sides"
   },
-  "2317290392451225": {
+  "fb-0f81f1c161ff": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2572,7 +2572,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1472129515028579": {
+  "fb-93c1eca9fa1c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2582,7 +2582,7 @@
    "full_photo": true,
    "why": "rocker seat on rocking base"
   },
-  "1173107735249122": {
+  "fb-50b09d4f8a17": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2592,7 +2592,7 @@
    "full_photo": false,
    "why": "two padded loungers with covers"
   },
-  "1435402655206629": {
+  "fb-b42b86a076d1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2602,7 +2602,7 @@
    "full_photo": false,
    "why": "padded nest with bolsters and wrap"
   },
-  "1048637021476794": {
+  "fb-d75291ac21ac": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2612,7 +2612,7 @@
    "full_photo": false,
    "why": "baby nest, stock photo"
   },
-  "2360359454504258": {
+  "fb-bcf976f28cd9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2622,7 +2622,7 @@
    "full_photo": false,
    "why": "head support, potty seat, bath tub lot"
   },
-  "1496467345914028": {
+  "fb-e6ae14c34c08": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2632,7 +2632,7 @@
    "full_photo": false,
    "why": "mesh bather"
   },
-  "1084718730621136": {
+  "fb-ba89c609f215": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2642,7 +2642,7 @@
    "full_photo": false,
    "why": "inflatable play ring"
   },
-  "2089260338384762": {
+  "fb-0a58a830807d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2652,7 +2652,7 @@
    "full_photo": false,
    "why": "bouncer rocker with toy bar"
   },
-  "1459602226236645": {
+  "fb-9f6f2b8d9098": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2662,7 +2662,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "2107359586552332": {
+  "fb-7f832436cf02": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2672,7 +2672,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1531803328784752": {
+  "fb-3cfe139c8981": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2682,7 +2682,7 @@
    "full_photo": false,
    "why": "soother with rocker seat"
   },
-  "1433907282246070": {
+  "fb-3bb753f4e6f5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2692,7 +2692,7 @@
    "full_photo": false,
    "why": "wooden rocker seat"
   },
-  "2137647067120503": {
+  "fb-49034a945088": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2702,7 +2702,7 @@
    "full_photo": false,
    "why": "activity seat with tray"
   },
-  "1710905704063221": {
+  "fb-5021f679eccd": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -2712,7 +2712,7 @@
    "full_photo": true,
    "why": "swing or rocker seat with insert"
   },
-  "1157937840150863": {
+  "fb-d0182661e015": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2722,7 +2722,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1486881799831078": {
+  "fb-fbfd48dc83fc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2732,7 +2732,7 @@
    "full_photo": false,
    "why": "rocker seat with handle"
   },
-  "1794630124910292": {
+  "fb-498af793e67a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2742,7 +2742,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1470199151747383": {
+  "fb-aaaa6aaae35f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2752,7 +2752,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1696421491459228": {
+  "fb-c20cf90f125e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2762,7 +2762,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "3498634890303054": {
+  "fb-dc48e2892866": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2772,7 +2772,7 @@
    "full_photo": false,
    "why": "bouncer with toy bar"
   },
-  "1129123682870185": {
+  "fb-410842e0b4e0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2782,7 +2782,7 @@
    "full_photo": false,
    "why": "twin folding bassinets"
   },
-  "1345552764198307": {
+  "fb-14c3fc278fa7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2792,7 +2792,7 @@
    "full_photo": false,
    "why": "electric swing, store screenshot"
   },
-  "1468944701764222": {
+  "fb-449ed1d50c5f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2802,7 +2802,7 @@
    "full_photo": false,
    "why": "inflatable couch in bag"
   },
-  "1163701873261920": {
+  "fb-9ea68021c761": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2812,7 +2812,7 @@
    "full_photo": false,
    "why": "baby nest with pillow"
   },
-  "1821975642445063": {
+  "fb-132e6fca76a2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2822,7 +2822,7 @@
    "full_photo": false,
    "why": "padded nest with bolsters and wrap"
   },
-  "4634015306744134": {
+  "fb-acd82bf4111f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -2832,7 +2832,7 @@
    "full_photo": true,
    "why": "baby nest under matching quilt"
   },
-  "1763490528248799": {
+  "fb-e4c989cd8a27": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2842,7 +2842,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "900440253097333": {
+  "fb-09dfa7469c9c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2852,7 +2852,7 @@
    "full_photo": false,
    "why": "mechanical rocker seat"
   },
-  "1174997201767460": {
+  "fb-840c5fa73b97": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2862,7 +2862,7 @@
    "full_photo": true,
    "why": "deep sling between rails, folding rocker legs, vibration unit"
   },
-  "2654234021673387": {
+  "fb-8f4b0b3f340e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2872,7 +2872,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2939611863070739": {
+  "fb-eb53303a04b5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2882,7 +2882,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "1862643301540182": {
+  "fb-081441065f01": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -2892,7 +2892,7 @@
    "full_photo": true,
    "why": "deep harnessed cradle with canopy on folding legs"
   },
-  "1676994220269717": {
+  "fb-b87c974472aa": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2902,7 +2902,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1002763716212978": {
+  "fb-cd935798ac6b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2912,7 +2912,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1024536419947688": {
+  "fb-e85b94c3bfce": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2922,7 +2922,7 @@
    "full_photo": false,
    "why": "boxed rocker seat"
   },
-  "2197636314295834": {
+  "fb-0c986e343164": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2932,7 +2932,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1807063230558349": {
+  "fb-3662c030abf4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2942,7 +2942,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1372927114309435": {
+  "fb-ddc85261d5ae": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2952,7 +2952,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1046661481382101": {
+  "fb-1f616ebed478": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2962,7 +2962,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2132156170735710": {
+  "fb-dc9470198b41": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2972,7 +2972,7 @@
    "full_photo": false,
    "why": "glider swing"
   },
-  "1680266670216974": {
+  "fb-fe621897ac63": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2982,7 +2982,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1071893385240953": {
+  "fb-2e95ccdc50f9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -2992,7 +2992,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "27500562902933556": {
+  "fb-c3b05988fc16": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3002,7 +3002,7 @@
    "full_photo": false,
    "why": "soft baby nest with raised padded sides"
   },
-  "1145727014505357": {
+  "fb-56ef5ff6d2dd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3012,7 +3012,7 @@
    "full_photo": true,
    "why": "plastic daycare cot"
   },
-  "2505939546499104": {
+  "fb-8e3e050f9bba": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3022,7 +3022,7 @@
    "full_photo": true,
    "why": "soft bolster nest with straps, close-up"
   },
-  "1450712589901002": {
+  "fb-e6483b09947c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3032,7 +3032,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1617535623210372": {
+  "fb-9b692f2cd785": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3042,7 +3042,7 @@
    "full_photo": true,
    "why": "rocker seat with toy bar"
   },
-  "3620814891415247": {
+  "fb-7d586dc5d571": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3052,7 +3052,7 @@
    "full_photo": false,
    "why": "electric swing seat"
   },
-  "2184586245471393": {
+  "fb-082e66780c05": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3062,7 +3062,7 @@
    "full_photo": false,
    "why": "electric swing with net"
   },
-  "933016913146595": {
+  "fb-c6d35e4cd0e2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3072,7 +3072,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1810335309873491": {
+  "fb-2abf876e439f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3082,7 +3082,7 @@
    "full_photo": false,
    "why": "electric baby swing"
   },
-  "998850622608213": {
+  "fb-e3d265b7d2d9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3092,7 +3092,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1007478379082672": {
+  "fb-74b47c54dad2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3102,7 +3102,7 @@
    "full_photo": false,
    "why": "swing with rocker seat"
   },
-  "1681308473576076": {
+  "fb-ec4a7783dcbb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3112,7 +3112,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1087740244260601": {
+  "fb-a43a9368cb14": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3122,7 +3122,7 @@
    "full_photo": false,
    "why": "portable swing"
   },
-  "1459681753036959": {
+  "fb-2e512b11a6b5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3132,7 +3132,7 @@
    "full_photo": false,
    "why": "gliding swing"
   },
-  "1478257597703342": {
+  "fb-9c117425ebbd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3142,7 +3142,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1646073136975763": {
+  "fb-2be1e53af990": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3152,7 +3152,7 @@
    "full_photo": false,
    "why": "mamaRoo swing"
   },
-  "1475027041240029": {
+  "fb-febecdd403b2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3162,7 +3162,7 @@
    "full_photo": true,
    "why": "round pad with ruffled bolster ring, no frame"
   },
-  "1681785046640045": {
+  "fb-207f6753c754": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3172,7 +3172,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1627715062702633": {
+  "fb-9d295c7c0429": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3182,7 +3182,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1858414055580508": {
+  "fb-6fa7136039f1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3192,7 +3192,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "2205138450274970": {
+  "fb-dd8068aaa5d5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3202,7 +3202,7 @@
    "full_photo": false,
    "why": "fabric bouncer"
   },
-  "2466866550432498": {
+  "fb-245ee384326a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3212,7 +3212,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "899389329383038": {
+  "fb-67148516d435": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3222,7 +3222,7 @@
    "full_photo": false,
    "why": "swing rocker"
   },
-  "2556041191525769": {
+  "fb-b8ba32c4376c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3232,7 +3232,7 @@
    "full_photo": true,
    "why": "swing or rocker seat"
   },
-  "1150544714060239": {
+  "fb-e22c2a9232ca": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3242,7 +3242,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1401518931561981": {
+  "fb-a4a26282a74b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3252,7 +3252,7 @@
    "full_photo": true,
    "why": "electric swing seat"
   },
-  "1856234138865912": {
+  "fb-91cec2344388": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3262,7 +3262,7 @@
    "full_photo": true,
    "why": "rocker seat, wood frame"
   },
-  "4546561772338446": {
+  "fb-5a9d52f06c81": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -3272,7 +3272,7 @@
    "full_photo": true,
    "why": "electric bassinet rocker"
   },
-  "1346930860791475": {
+  "fb-2c720af6d4f8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3282,7 +3282,7 @@
    "full_photo": true,
    "why": "bouncer rocker seat"
   },
-  "1690183492280554": {
+  "fb-5c7c675dd552": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3292,7 +3292,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1668103204991378": {
+  "fb-ff70a0d3e52f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3302,7 +3302,7 @@
    "full_photo": false,
    "why": "baby nest with padded sides"
   },
-  "1067838742923824": {
+  "fb-5501372ece65": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3312,7 +3312,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1465493958505250": {
+  "fb-114d78f82789": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3322,7 +3322,7 @@
    "full_photo": true,
    "why": "contoured lounger pad"
   },
-  "902279709595097": {
+  "fb-80d9f0f88e35": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3332,7 +3332,7 @@
    "full_photo": true,
    "why": "infant rocker seat"
   },
-  "1883084449360465": {
+  "fb-0218f13159d8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3342,7 +3342,7 @@
    "full_photo": true,
    "why": "baby nest opened flat; may be doll size"
   },
-  "1705968093947815": {
+  "fb-4001ed64e253": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3352,7 +3352,7 @@
    "full_photo": false,
    "why": "soft-sided travel lounge with canopy"
   },
-  "1445915320407214": {
+  "fb-60a3c5066f36": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3362,7 +3362,7 @@
    "full_photo": false,
    "why": "pregnancy pillow"
   },
-  "1414911647092104": {
+  "fb-7d9dec554fd5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3372,7 +3372,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1124432416866802": {
+  "fb-b790e5a5ae2a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3382,7 +3382,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1171354811987089": {
+  "fb-e2a21044eb96": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3392,7 +3392,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1352501796808768": {
+  "fb-d7e9f74f7042": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3402,7 +3402,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "4674406539503566": {
+  "fb-3b012b047869": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3412,7 +3412,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "29270383719293051": {
+  "fb-84420d8be106": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3422,7 +3422,7 @@
    "full_photo": false,
    "why": "adult glider chair"
   },
-  "933955779444638": {
+  "fb-4ac0c816ef49": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3432,7 +3432,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1548710953717718": {
+  "fb-826990481884": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3442,7 +3442,7 @@
    "full_photo": false,
    "why": "flat bassinet on legs"
   },
-  "1554507359697725": {
+  "fb-59cb68ec89df": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3452,7 +3452,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1054101457070720": {
+  "fb-7fed38950ffe": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3462,7 +3462,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1469801771147971": {
+  "fb-faf84f1b13dd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3472,7 +3472,7 @@
    "full_photo": true,
    "why": "rocker napper bassinet"
   },
-  "1423590649954251": {
+  "fb-c94bccfc622c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3482,7 +3482,7 @@
    "full_photo": true,
    "why": "rocker napper seat"
   },
-  "909860925427498": {
+  "fb-8aea825c5985": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3492,7 +3492,7 @@
    "full_photo": true,
    "why": "in-bed sleeper folded in its case"
   },
-  "1128269656657195": {
+  "fb-add713d49f6d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3502,7 +3502,7 @@
    "full_photo": true,
    "why": "in-bed sleeper with mesh sides"
   },
-  "953432393857527": {
+  "fb-b04b076741d2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3512,7 +3512,7 @@
    "full_photo": false,
    "why": "bedside co-sleeper bassinet"
   },
-  "1476845457877607": {
+  "fb-27e576c3b542": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3522,7 +3522,7 @@
    "full_photo": true,
    "why": "padded bolster lounger in package"
   },
-  "3368078063364439": {
+  "fb-a6e9368c6329": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3532,7 +3532,7 @@
    "full_photo": false,
    "why": "padded infant lounger"
   },
-  "1796816181539517": {
+  "fb-8a4e1b4aa475": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3542,7 +3542,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1541493581051838": {
+  "fb-c34ab3da3a08": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3552,7 +3552,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2051244012242733": {
+  "fb-cf488c2f92b3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3562,7 +3562,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1136131279268608": {
+  "fb-43e92c8c2822": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3572,7 +3572,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1669683591344753": {
+  "fb-9b141a9a7c93": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3582,7 +3582,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1096784526518967": {
+  "fb-f49e17f9a44d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3592,7 +3592,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1661693262261438": {
+  "fb-56a9fdf30ab9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3602,7 +3602,7 @@
    "full_photo": false,
    "why": "electric swing with canopy"
   },
-  "1756414675424145": {
+  "fb-80fba6903983": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3612,7 +3612,7 @@
    "full_photo": false,
    "why": "kids foam chair"
   },
-  "1591344116343062": {
+  "fb-9542a2ea5550": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3622,7 +3622,7 @@
    "full_photo": false,
    "why": "padded bolster nest"
   },
-  "1644134759895674": {
+  "fb-6f6ba9019fa0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3632,7 +3632,7 @@
    "full_photo": false,
    "why": "boxed swivel bassinet"
   },
-  "1504554881542915": {
+  "fb-b81a35588b68": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3642,7 +3642,7 @@
    "full_photo": false,
    "why": "boxed in-bed sleeper nest"
   },
-  "1766681711227441": {
+  "fb-eb99385ba332": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3652,7 +3652,7 @@
    "full_photo": false,
    "why": "bassinet on legs"
   },
-  "1475200714310216": {
+  "fb-27437c7de6b5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3662,7 +3662,7 @@
    "full_photo": false,
    "why": "infant bather"
   },
-  "2111601186063815": {
+  "fb-ef42632133c4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3672,7 +3672,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "2066595714049624": {
+  "fb-200097af031a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3682,7 +3682,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1457399336495156": {
+  "fb-f3da2e55e9cc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3692,7 +3692,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2381625759279174": {
+  "fb-6c33def4697a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3702,7 +3702,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2095383428021150": {
+  "fb-b0d156c5c32a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3712,7 +3712,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "1825677581789935": {
+  "fb-4e39b32bbe07": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3722,7 +3722,7 @@
    "full_photo": false,
    "why": "adult rocking cushion"
   },
-  "1650550173522501": {
+  "fb-7bb52a41c4cd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3732,7 +3732,7 @@
    "full_photo": false,
    "why": "wooden cradle"
   },
-  "1016954474654934": {
+  "fb-04869df19887": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3742,7 +3742,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2259591431640951": {
+  "fb-1899cc7eaab8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3752,7 +3752,7 @@
    "full_photo": true,
    "why": "wooden rocker seat"
   },
-  "1453785869549731": {
+  "fb-fdb1a84ba30a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3762,7 +3762,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1439241288114093": {
+  "fb-9eead401e011": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3772,7 +3772,7 @@
    "full_photo": true,
    "why": "Kori rocker seat"
   },
-  "4471193946486941": {
+  "fb-643cd19325b3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3782,7 +3782,7 @@
    "full_photo": true,
    "why": "bouncer seat close-up"
   },
-  "2088863931767748": {
+  "fb-6a1de38d2a48": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -3792,7 +3792,7 @@
    "full_photo": true,
    "why": "deep sling seat, mesh sides; sleeper or bouncer"
   },
-  "1463510462498630": {
+  "fb-a6cd1f5d98cd": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -3802,7 +3802,7 @@
    "full_photo": true,
    "why": "Graco seat with handles; lounger or swing seat"
   },
-  "2169620680615762": {
+  "fb-b2fcc979e3e0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3812,7 +3812,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "3920185751468881": {
+  "fb-d8abc282fffb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3822,7 +3822,7 @@
    "full_photo": false,
    "why": "boxed travel lounge nest"
   },
-  "3109988342702005": {
+  "fb-54f769ffca89": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3832,7 +3832,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "1147860568244178": {
+  "fb-cf50c95f3029": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3842,7 +3842,7 @@
    "full_photo": false,
    "why": "electric swing rocker"
   },
-  "1155944373825537": {
+  "fb-c75e3865302c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3852,7 +3852,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2002133246972618": {
+  "fb-86b626514cea": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3862,7 +3862,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1805109677211795": {
+  "fb-25d510cdf432": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3872,7 +3872,7 @@
    "full_photo": false,
    "why": "bassinet with net"
   },
-  "2079124179670247": {
+  "fb-5eae9898f0bc": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3882,7 +3882,7 @@
    "full_photo": false,
    "why": "boxed rocker seat"
   },
-  "1603302858044641": {
+  "fb-c780493f46c9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3892,7 +3892,7 @@
    "full_photo": true,
    "why": "flat-floor rocking bassinet"
   },
-  "2066307820665546": {
+  "fb-9022ae56e6fe": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3902,7 +3902,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1348111227506293": {
+  "fb-4db4d7857611": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3912,7 +3912,7 @@
    "full_photo": true,
    "why": "harnessed deep cradle on rocker legs"
   },
-  "1634514524790141": {
+  "fb-63cc815e0400": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3922,7 +3922,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "2932102460507685": {
+  "fb-1922e551f6e0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3932,7 +3932,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1162158089636974": {
+  "fb-94724fc619be": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -3942,7 +3942,7 @@
    "full_photo": true,
    "why": "boxed cradle rocker"
   },
-  "1827543442008539": {
+  "fb-b98757f5cf3b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -3952,7 +3952,7 @@
    "full_photo": false,
    "why": "padded bolster nest"
   },
-  "4544344295841764": {
+  "fb-8d7b798cc8a2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -3962,7 +3962,7 @@
    "full_photo": true,
    "why": "padded pad with raised sides"
   },
-  "1158493460082588": {
+  "fb-677c90a14eec": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3972,7 +3972,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1772099064923381": {
+  "fb-4dd716aff079": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3982,7 +3982,7 @@
    "full_photo": true,
    "why": "rocker seat, side view"
   },
-  "1103677588873851": {
+  "fb-1f5a56cf5662": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -3992,7 +3992,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1031818066132245": {
+  "fb-ddf8106fc1d4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4002,7 +4002,7 @@
    "full_photo": true,
    "why": "rocker seat, side view"
   },
-  "1030749129687999": {
+  "fb-c18a088f49ec": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4012,7 +4012,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "984234331072949": {
+  "fb-4e0a7ea78ce8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4022,7 +4022,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "27518001787897701": {
+  "fb-712741ad64f6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4032,7 +4032,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1485563432885066": {
+  "fb-95b048ae8c52": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -4042,7 +4042,7 @@
    "full_photo": true,
    "why": "harnessed sleeper cradle on low rocker frame"
   },
-  "2322571908479045": {
+  "fb-9b6313edc7ab": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -4052,7 +4052,7 @@
    "full_photo": true,
    "why": "netted cradle rocker"
   },
-  "1921328172363904": {
+  "fb-e11081b7c84e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4062,7 +4062,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2221049775117108": {
+  "fb-46f684bc3d87": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4072,7 +4072,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2163342757879468": {
+  "fb-0907e9140fd7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4082,7 +4082,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "3022208511445188": {
+  "fb-66fdb5fb0332": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4092,7 +4092,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1753661772717630": {
+  "fb-09462329cc72": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4102,7 +4102,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1551212840161488": {
+  "fb-3289dfa8b2c6": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4112,7 +4112,7 @@
    "full_photo": true,
    "why": "bolster pod lounger with handle"
   },
-  "928842599576269": {
+  "fb-30b74f95e80f": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -4122,7 +4122,7 @@
    "full_photo": true,
    "why": "photo is ad text only, no product"
   },
-  "1035517092406367": {
+  "fb-967dc3a154c5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4132,7 +4132,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1643222050634383": {
+  "fb-92e7584a2db5": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -4142,7 +4142,7 @@
    "full_photo": true,
    "why": "playard napper with canopy; incline not visible"
   },
-  "4131797233623222": {
+  "fb-55c4f7a11249": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4152,7 +4152,7 @@
    "full_photo": true,
    "why": "swing bouncer seat"
   },
-  "1114059347892124": {
+  "fb-2142a1ec39ad": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -4162,7 +4162,7 @@
    "full_photo": true,
    "why": "rocking bassinets with canopies"
   },
-  "1667777398401933": {
+  "fb-77771685cb17": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4172,7 +4172,7 @@
    "full_photo": true,
    "why": "swing or rocker seat"
   },
-  "1174903715205289": {
+  "fb-6c3e9db18ea6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4182,7 +4182,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2243190196227007": {
+  "fb-0ad7b258ede3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4192,7 +4192,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1747539329664071": {
+  "fb-6dbbe5f4bc3f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4202,7 +4202,7 @@
    "full_photo": false,
    "why": "rocker chair"
   },
-  "1836202221033897": {
+  "fb-445df5db88d7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4212,7 +4212,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "1506226388087946": {
+  "fb-b2c85843dcb3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4222,7 +4222,7 @@
    "full_photo": true,
    "why": "rocker seat, wood frame"
   },
-  "2165362904353957": {
+  "fb-930cb8ec07db": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4232,7 +4232,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2520619451752019": {
+  "fb-bc052c0bd735": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4242,7 +4242,7 @@
    "full_photo": false,
    "why": "wooden rocker seat"
   },
-  "2166831210890653": {
+  "fb-e6b4edfaf9fa": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4252,7 +4252,7 @@
    "full_photo": true,
    "why": "glider swing seat"
   },
-  "1122561167146201": {
+  "fb-b61acb5d4b2c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4262,7 +4262,7 @@
    "full_photo": false,
    "why": "baby nest, stock photo"
   },
-  "1468550998563396": {
+  "fb-575a1a04495a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4272,7 +4272,7 @@
    "full_photo": false,
    "why": "bassinet with mobile"
   },
-  "1816336923011751": {
+  "fb-e8367cdfddfa": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -4282,7 +4282,7 @@
    "full_photo": true,
    "why": "napper on rocking stand; incline not visible"
   },
-  "1792526252008265": {
+  "fb-a598576e2fd5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4292,7 +4292,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1853023822565667": {
+  "fb-57f33e7b5dba": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4302,7 +4302,7 @@
    "full_photo": false,
    "why": "padded lounger with cover"
   },
-  "1156976490400284": {
+  "fb-979f166962f5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4312,7 +4312,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "2102318533991132": {
+  "fb-04bdb1ae061d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4322,7 +4322,7 @@
    "full_photo": false,
    "why": "contoured lounger pad"
   },
-  "1694288812364268": {
+  "fb-088db58302cf": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4332,7 +4332,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "1066435132658994": {
+  "fb-0ca116dd678f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -4342,7 +4342,7 @@
    "full_photo": true,
    "why": "soft padded pod, no frame"
   },
-  "1502607641904328": {
+  "fb-3fdcd9d880fd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4352,7 +4352,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "4324781787836955": {
+  "fb-5ee7b4d97847": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4362,7 +4362,7 @@
    "full_photo": true,
    "why": "deep mesh-sided cradle on folding rocker legs"
   },
-  "4606973732867079": {
+  "fb-d5d86a6bf6f5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4372,7 +4372,7 @@
    "full_photo": true,
    "why": "rocker napper bassinet"
   },
-  "1470480801713747": {
+  "fb-b1366c0e416d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4382,7 +4382,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "892718500129348": {
+  "fb-fdc5abc51d07": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4392,7 +4392,7 @@
    "full_photo": true,
    "why": "deep harnessed cradle with canopy; titled sleeper"
   },
-  "1444799477774312": {
+  "fb-70266a758132": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -4402,7 +4402,7 @@
    "full_photo": true,
    "why": "mesh-sided plush cradle with harness and power cord"
   },
-  "1444888280813349": {
+  "fb-bb070eb55a57": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4412,7 +4412,7 @@
    "full_photo": false,
    "why": "wire-frame bouncer"
   },
-  "2580285662446863": {
+  "fb-9441ed54651f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4422,7 +4422,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "1103587676006033": {
+  "fb-23f9ef967887": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4432,7 +4432,7 @@
    "full_photo": false,
    "why": "rocker seat"
   },
-  "2241300399785903": {
+  "fb-d15426cdd0ac": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4442,7 +4442,7 @@
    "full_photo": true,
    "why": "Kori rocker seat"
   },
-  "1734671348666335": {
+  "fb-d077db33d9e8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4452,7 +4452,7 @@
    "full_photo": true,
    "why": "wooden rocker seat"
   },
-  "1320076920875383": {
+  "fb-c3242be25a9a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4462,7 +4462,7 @@
    "full_photo": false,
    "why": "fabric bouncer"
   },
-  "1058067043937469": {
+  "fb-2ea890639510": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4472,7 +4472,7 @@
    "full_photo": false,
    "why": "cloud rocking toy"
   },
-  "1033613819493358": {
+  "fb-284ad619f455": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4482,7 +4482,7 @@
    "full_photo": false,
    "why": "bouncer seat"
   },
-  "1696010608784481": {
+  "fb-55c7d537baec": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4492,7 +4492,7 @@
    "full_photo": false,
    "why": "newborn lounger pillow with center recess"
   },
-  "1052609864366655": {
+  "fb-80667309a385": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4502,7 +4502,7 @@
    "full_photo": true,
    "why": "padded nest lounger"
   },
-  "4292374537692429": {
+  "fb-2b36d5c306e7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4512,7 +4512,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "4585293391800379": {
+  "fb-a8d0ce728e17": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4522,7 +4522,7 @@
    "full_photo": false,
    "why": "packaged lounger"
   },
-  "1691836479244999": {
+  "fb-e966ba46b685": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4532,7 +4532,7 @@
    "full_photo": false,
    "why": "padded infant lounger"
   },
-  "2557874747983076": {
+  "fb-1ab2e77ebe1a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4542,7 +4542,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "2269723553432218": {
+  "fb-60f18b122160": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4552,7 +4552,7 @@
    "full_photo": false,
    "why": "nursing pillow"
   },
-  "1688434242810497": {
+  "fb-76633b05b1bd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4562,7 +4562,7 @@
    "full_photo": false,
    "why": "bassinet parts in box"
   },
-  "1589990216228890": {
+  "fb-dcd29f7bace4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4572,7 +4572,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1608661734200741": {
+  "fb-25e34cff6841": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4582,7 +4582,7 @@
    "full_photo": true,
    "why": "soft portable nest"
   },
-  "1155609503639773": {
+  "fb-54993adca38d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4592,7 +4592,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2274327119860145": {
+  "fb-4acb3302f64c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4602,7 +4602,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1157338854005449": {
+  "fb-015a9699a8a4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4612,7 +4612,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "904202046096273": {
+  "fb-69da1a336599": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4622,7 +4622,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "3542530642596331": {
+  "fb-a3fc5cdcaabb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4632,7 +4632,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1454966063237555": {
+  "fb-363f485a4023": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -4642,7 +4642,7 @@
    "full_photo": true,
    "why": "harnessed sleeper cradle on low rocker feet"
   },
-  "984444780945358": {
+  "fb-55bb1256f2bb": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4652,7 +4652,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2215993619291960": {
+  "fb-9d38b180b52a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4662,7 +4662,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "994628143726761": {
+  "fb-5ad7ff754102": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4672,7 +4672,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "908167148507846": {
+  "fb-4dee3edc4885": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4682,7 +4682,7 @@
    "full_photo": false,
    "why": "bouncer rocker seat"
   },
-  "1329631245263724": {
+  "fb-a27627b7e32d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4692,7 +4692,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "997768039951355": {
+  "fb-ecf6f2e5e859": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4702,7 +4702,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1878044893606732": {
+  "fb-5c2b7cf602ad": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4712,7 +4712,7 @@
    "full_photo": true,
    "why": "in-bed sleeper with soft sides"
   },
-  "1729199688330875": {
+  "fb-874b63bab146": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4722,7 +4722,7 @@
    "full_photo": true,
    "why": "wedge lounger with bolster ring"
   },
-  "1697373408006078": {
+  "fb-7c21445adb7c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4732,7 +4732,7 @@
    "full_photo": false,
    "why": "packaged baby lounge"
   },
-  "1139669525696422": {
+  "fb-1c917cee81e1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4742,7 +4742,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "1654729273119585": {
+  "fb-a957b4fc3730": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4752,7 +4752,7 @@
    "full_photo": false,
    "why": "swivel bassinet"
   },
-  "2318205935385854": {
+  "fb-afddfc07eb35": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4762,7 +4762,7 @@
    "full_photo": true,
    "why": "padded pod with raised sides"
   },
-  "1623577712812388": {
+  "fb-0a8028656193": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4772,7 +4772,7 @@
    "full_photo": false,
    "why": "in-bed sleeper nest"
   },
-  "2881409418897444": {
+  "fb-d96c5f1fc33b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4782,7 +4782,7 @@
    "full_photo": false,
    "why": "in-bed sleeper nest"
   },
-  "29202642756058419": {
+  "fb-87e711ad6a40": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4792,7 +4792,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "27336049069399096": {
+  "fb-26a8acd26a1c": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4802,7 +4802,7 @@
    "full_photo": true,
    "why": "electric swing seat"
   },
-  "1591682572482824": {
+  "fb-a3ba4376990d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4812,7 +4812,7 @@
    "full_photo": true,
    "why": "bouncer seat close-up"
   },
-  "1904271327676164": {
+  "fb-9998d6723474": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4822,7 +4822,7 @@
    "full_photo": false,
    "why": "adult rocking cushion"
   },
-  "1116479634586455": {
+  "fb-2daa82e6f568": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4832,7 +4832,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2262658087641038": {
+  "fb-717f24e86f1a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4842,7 +4842,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "2274500646698119": {
+  "fb-3669f3b16f6d": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -4852,7 +4852,7 @@
    "full_photo": true,
    "why": "screenshot of bedside bassinets"
   },
-  "1982415236056673": {
+  "fb-2bb62ed25331": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4862,7 +4862,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1947919849238148": {
+  "fb-5401b5c4b5a6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4872,7 +4872,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "863568970059374": {
+  "fb-e07837147b5e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4882,7 +4882,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "963239843330906": {
+  "fb-430772d05f4a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4892,7 +4892,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1863889128371238": {
+  "fb-7c3717bc4c58": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4902,7 +4902,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1633999788408034": {
+  "fb-8eb1b3bda509": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4912,7 +4912,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1185389247124322": {
+  "fb-e0066f70d1f8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -4922,7 +4922,7 @@
    "full_photo": false,
    "why": "baby nest plus changing pad"
   },
-  "1479680817409633": {
+  "fb-2f7ad7ee8f34": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4932,7 +4932,7 @@
    "full_photo": false,
    "why": "gliding swing"
   },
-  "1789686958751121": {
+  "fb-6b343894ccb8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4942,7 +4942,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1409765291253830": {
+  "fb-b22987f24bda": {
    "type": "other",
    "is_it": "no",
    "sure": false,
@@ -4952,7 +4952,7 @@
    "full_photo": true,
    "why": "photo shows play dome; title says rocker sleeper"
   },
-  "4580038645590306": {
+  "fb-48883874b17f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4962,7 +4962,7 @@
    "full_photo": true,
    "why": "flat bassinet on legs"
   },
-  "1575176064650475": {
+  "fb-42454efb4db2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4972,7 +4972,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1036117105689353": {
+  "fb-4f6db2f9eb69": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4982,7 +4982,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1673005360433431": {
+  "fb-87a44b2f8dbd": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -4992,7 +4992,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1359158903057105": {
+  "fb-c454e21c6111": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5002,7 +5002,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "2174163206497841": {
+  "fb-ab35e0e5aa70": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -5012,7 +5012,7 @@
    "full_photo": true,
    "why": "playard napper seat with canopy; incline unclear"
   },
-  "26494043006905414": {
+  "fb-64bfe0140005": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -5022,7 +5022,7 @@
    "full_photo": true,
    "why": "playard napper with canopy; incline not visible"
   },
-  "1824427858971307": {
+  "fb-26ad128b5b7f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5032,7 +5032,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1022209174033970": {
+  "fb-322dde0dd345": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5042,7 +5042,7 @@
    "full_photo": true,
    "why": "deep cradle, harness insert, projector arm, rocker legs"
   },
-  "2272274267029097": {
+  "fb-650b24d89616": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5052,7 +5052,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1214412830831004": {
+  "fb-56195febdbf8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5062,7 +5062,7 @@
    "full_photo": false,
    "why": "soft-sided travel lounge"
   },
-  "1549340020317993": {
+  "fb-b2b0a1ff00f0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5072,7 +5072,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1098241765986394": {
+  "fb-f2b7c9fcb8e0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5082,7 +5082,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1711412940329059": {
+  "fb-be093bb09422": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5092,7 +5092,7 @@
    "full_photo": false,
    "why": "inflatable play nest"
   },
-  "1075535908560774": {
+  "fb-4bf234ab2b99": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5102,7 +5102,7 @@
    "full_photo": false,
    "why": "sleep sack"
   },
-  "1866305957679506": {
+  "fb-d6bd4920fae4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5112,7 +5112,7 @@
    "full_photo": false,
    "why": "swing and bouncer"
   },
-  "1744518840000639": {
+  "fb-8f0424f51c38": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5122,7 +5122,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "2313104015894929": {
+  "fb-682d1369afd7": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5132,7 +5132,7 @@
    "full_photo": false,
    "why": "plush rocking toy"
   },
-  "1101202365955124": {
+  "fb-5eb17c5aadf2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5142,7 +5142,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1739284413831245": {
+  "fb-c38f8b6d3056": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5152,7 +5152,7 @@
    "full_photo": true,
    "why": "electric bouncer seat"
   },
-  "1561072202188675": {
+  "fb-7192cb8a6ddf": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5162,7 +5162,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "30482966784637106": {
+  "fb-fbd5af3aa307": {
    "type": "inclined_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5172,7 +5172,7 @@
    "full_photo": true,
    "why": "deep mesh-sided cradle on rocker frame, logo hub"
   },
-  "983760364329022": {
+  "fb-4509f28ce14b": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5182,7 +5182,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1641864690745226": {
+  "fb-d31d9ccac58d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5192,7 +5192,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1568828054996187": {
+  "fb-b4965420e828": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5202,7 +5202,7 @@
    "full_photo": false,
    "why": "Leaf rocker seat"
   },
-  "1817693175860342": {
+  "fb-3b39fc58eec6": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5212,7 +5212,7 @@
    "full_photo": false,
    "why": "bouncer rocker seat"
   },
-  "1465112015372085": {
+  "fb-f7c7b85ff657": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -5222,7 +5222,7 @@
    "full_photo": true,
    "why": "plastic slatted frame with fabric; type unclear"
   },
-  "2572961603180761": {
+  "fb-1482dbecef0f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5232,7 +5232,7 @@
    "full_photo": false,
    "why": "kids sofa"
   },
-  "1047930818124174": {
+  "fb-a878ca93076e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5242,7 +5242,7 @@
    "full_photo": false,
    "why": "padded nest with pillow"
   },
-  "1550423760446618": {
+  "fb-7fa4a0019dd0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5252,7 +5252,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1444121218785476": {
+  "fb-061f58dc9e64": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5262,7 +5262,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "1369545731875871": {
+  "fb-c6e1533eafff": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5272,7 +5272,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1448969790022585": {
+  "fb-32916255ada9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -5282,7 +5282,7 @@
    "full_photo": true,
    "why": "in-bed sleeper folded shut"
   },
-  "1134582195834446": {
+  "fb-9927643c8fba": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5292,7 +5292,7 @@
    "full_photo": false,
    "why": "crib"
   },
-  "1668021271476731": {
+  "fb-f2ce53629d98": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5302,7 +5302,7 @@
    "full_photo": false,
    "why": "toy bundle"
   },
-  "1140933295002687": {
+  "fb-9f5065824e32": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5312,7 +5312,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1821908305735832": {
+  "fb-69ba03c7f4a5": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5322,7 +5322,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "1036963985652355": {
+  "fb-29d75bc26ac2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5332,7 +5332,7 @@
    "full_photo": false,
    "why": "electric swing"
   },
-  "1689653885856670": {
+  "fb-9ab3a67e4a9b": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -5342,7 +5342,7 @@
    "full_photo": true,
    "why": "mesh-sided cradle on wood rockers; incline unclear"
   },
-  "4552380765081886": {
+  "fb-40f1b75f787a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5352,7 +5352,7 @@
    "full_photo": false,
    "why": "plush rocking toys"
   },
-  "1997390847598284": {
+  "fb-9bf51cc2d0d3": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5362,7 +5362,7 @@
    "full_photo": false,
    "why": "bouncer seat"
   },
-  "3123667667839198": {
+  "fb-e58bc3770af7": {
    "type": "unclear",
    "is_it": "unclear",
    "sure": false,
@@ -5372,7 +5372,7 @@
    "full_photo": true,
    "why": "deep mesh-sided harness seat; frame not shown"
   },
-  "1753239322526926": {
+  "fb-d7d6becd6c5f": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5382,7 +5382,7 @@
    "full_photo": false,
    "why": "swing or rocker seat"
   },
-  "1532655528700015": {
+  "fb-f47bc387f13a": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5392,7 +5392,7 @@
    "full_photo": false,
    "why": "boxed Kori rocker"
   },
-  "1449746423208946": {
+  "fb-310f6e70535d": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5402,7 +5402,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1061075806384338": {
+  "fb-b2956714de39": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5412,7 +5412,7 @@
    "full_photo": false,
    "why": "stroller rocking device"
   },
-  "1767479887592809": {
+  "fb-81f7950377e9": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5422,7 +5422,7 @@
    "full_photo": true,
    "why": "fabric bouncer"
   },
-  "1423047579933671": {
+  "fb-358e752057c1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5432,7 +5432,7 @@
    "full_photo": false,
    "why": "folded rocker seat"
   },
-  "1659893015312098": {
+  "fb-d500056bf727": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5442,7 +5442,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1485908676598527": {
+  "fb-8b8afc50c86e": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5452,7 +5452,7 @@
    "full_photo": false,
    "why": "bedside bassinet"
   },
-  "1679339657040309": {
+  "fb-b5e4d784b204": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5462,7 +5462,7 @@
    "full_photo": false,
    "why": "padded lounger with raised rim"
   },
-  "2137151750489367": {
+  "fb-b93ada565c2b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -5472,7 +5472,7 @@
    "full_photo": true,
    "why": "velvet-covered padded lounger shape"
   },
-  "1397262033472775": {
+  "fb-84b793153221": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5482,7 +5482,7 @@
    "full_photo": false,
    "why": "toddler canvas swing"
   },
-  "1722514212882980": {
+  "fb-9e8ee51d4a06": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5492,7 +5492,7 @@
    "full_photo": true,
    "why": "bunny bolster lounger pillow"
   },
-  "2378624925878747": {
+  "fb-bb4b761ba0d5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -5502,7 +5502,7 @@
    "full_photo": true,
    "why": "covered lounger-shaped pad"
   },
-  "3627159147436749": {
+  "fb-630b0fb52ee9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5512,7 +5512,7 @@
    "full_photo": false,
    "why": "padded baby nest"
   },
-  "1077310988474493": {
+  "fb-86a7220e81c5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": true,
@@ -5522,7 +5522,7 @@
    "full_photo": false,
    "why": "padded nest with pillow"
   },
-  "4071614489811672": {
+  "fb-cf963a87cf40": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "sure": false,
@@ -5532,7 +5532,7 @@
    "full_photo": false,
    "why": "screenshot of bolster reflux nest"
   },
-  "2365138964338512": {
+  "fb-5001ec2eae51": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5542,7 +5542,7 @@
    "full_photo": false,
    "why": "infant car seat"
   },
-  "1629762729165152": {
+  "fb-2ef8d829a859": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5552,7 +5552,7 @@
    "full_photo": false,
    "why": "electric swing ad"
   },
-  "1427712422345980": {
+  "fb-8b982c8c00a0": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5562,7 +5562,7 @@
    "full_photo": false,
    "why": "wooden rocker seat"
   },
-  "2303991690424847": {
+  "fb-257fe99822d1": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5572,7 +5572,7 @@
    "full_photo": false,
    "why": "rocker napper bassinet"
   },
-  "1351402000285178": {
+  "fb-05a3ce242d13": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5582,7 +5582,7 @@
    "full_photo": false,
    "why": "infant-to-toddler rocker"
   },
-  "1029129312933607": {
+  "fb-27238593dec8": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5592,7 +5592,7 @@
    "full_photo": false,
    "why": "baby swing"
   },
-  "1801063044246965": {
+  "fb-f1ee1a2de478": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5602,7 +5602,7 @@
    "full_photo": true,
    "why": "infant rocker seat"
   },
-  "1168799952344898": {
+  "fb-ec0fec251191": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5612,7 +5612,7 @@
    "full_photo": false,
    "why": "swing seat"
   },
-  "1585033069683237": {
+  "fb-8d4a3b7dcc56": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5622,7 +5622,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "3356137261251820": {
+  "fb-d6b176f940ae": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5632,7 +5632,7 @@
    "full_photo": false,
    "why": "electric rocker seat"
   },
-  "1148580157831243": {
+  "fb-6691e1becfc4": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5642,7 +5642,7 @@
    "full_photo": false,
    "why": "infant rocker seat"
   },
-  "1777023413381284": {
+  "fb-85cc60a58ee2": {
    "type": "other",
    "is_it": "no",
    "sure": true,
@@ -5652,7 +5652,7 @@
    "full_photo": false,
    "why": "rocking bassinet"
   },
-  "2271123893461742": {
+  "fb-52b92efa2880": {
    "type": "other",
    "is_it": "no",
    "sure": true,

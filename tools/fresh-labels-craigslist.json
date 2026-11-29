@@ -2,7 +2,7 @@
   "labeller": "blind AI review (Claude), title + one photo + CPSC data",
   "labelled_at": "2026-11-15T22:35:14Z",
   "labels": {
-    "9iiUa6cDZFFnK6FabQCtwx": {
+    "cl-17260586fc80": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -12,7 +12,7 @@
       "confidence": "high",
       "outside_db": "Dream On Me 2-in-1 Bassinet to Cradle, models 439-A/B/G/P/W (CPSC recall 15-088, March 2015; side wire supports can disconnect) - same product family, check the model number."
     },
-    "7qJDtxqVNA599GvrzN9sAa": {
+    "cl-74f8839ccc38": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -22,7 +22,7 @@
       "confidence": "high",
       "outside_db": "Dream On Me 2-in-1 Bassinet to Cradle, models 439-A/B/G/P/W (CPSC recall 15-088, March 2015; side wire supports can disconnect) - same product family, check the model number."
     },
-    "upTYnx8vqnFUqdbVYj5Pdc": {
+    "cl-6377ab643b7d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -32,7 +32,7 @@
       "confidence": "high",
       "outside_db": "Dream On Me 2-in-1 Bassinet to Cradle, models 439-A/B/G/P/W (CPSC recall 15-088, March 2015; side wire supports can disconnect) - same product family, check the model number."
     },
-    "iFQvcEmHKPKerMkDXJD58E": {
+    "cl-76f30c0ec887": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -42,7 +42,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "uBnaYXbUqFuPWeG87jLfM6": {
+    "cl-9f91591ba092": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -52,7 +52,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "pJw5y6o4WSRxr4oeiApiko": {
+    "cl-9aace762b1b4": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -62,7 +62,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "pReCHkjcc95wSoVaPfLgqd": {
+    "cl-f6afce3ff829": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -72,7 +72,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "cAEkKkTjPE14UPnAUArcjC": {
+    "cl-e2931587b412": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -82,7 +82,7 @@
       "confidence": "high",
       "outside_db": "Dream On Me 2-in-1 Bassinet to Cradle, models 439-A/B/G/P/W (CPSC recall 15-088, March 2015; side wire supports can disconnect) - same product family, check the model number."
     },
-    "mUAr55Yz7FRaxXR9wBwcrb": {
+    "cl-375f60dbbe13": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -92,7 +92,7 @@
       "confidence": "high",
       "outside_db": "Dream On Me 2-in-1 Bassinet to Cradle, models 439-A/B/G/P/W (CPSC recall 15-088, March 2015; side wire supports can disconnect) - same product family, check the model number."
     },
-    "nwxgNThJXHm5ijpMeKj9dM": {
+    "cl-9ef724ece053": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -102,7 +102,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "oJH3H12FamDaf9xzEFdumH": {
+    "cl-796ecc1178ee": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -112,7 +112,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "3fb6gMoNcs7Fohbngyy66o": {
+    "cl-f014929a47fc": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -122,7 +122,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "p7sUeruEutRtxa8axKMGrv": {
+    "cl-b05b07328b2d": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -132,7 +132,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "uCu4PtUUJSzFQi2UWvdqCj": {
+    "cl-9795060b272c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -142,7 +142,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "jNY7SgqiYoMegAv25vrhJZ": {
+    "cl-c31cc1ef3a3c": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -152,7 +152,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "1SA89f6YexajtscoW2EDom": {
+    "cl-4fabfc4ff848": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -162,7 +162,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "iREHL3y4rSNYsnbeKMaMXh": {
+    "cl-36cf95798975": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -172,7 +172,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "7BaFFhVJLdK6MuZf5aYVY2": {
+    "cl-7b8a610d46fe": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -182,7 +182,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "9xBXsyJNTuAvbwrWYzz7F6": {
+    "cl-3fa9c3e11148": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -192,7 +192,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "24zFjFPHBXSrmUrmGtSox2": {
+    "cl-9809727e3eef": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -202,7 +202,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "d1GS49KqHDMASkJyq4H4BE": {
+    "cl-511446c6905d": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -212,7 +212,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "aThmQd5LBMKYBkQRYRKdyC": {
+    "cl-ad351b111a6a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -222,7 +222,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "a7G4Uq9Po9cuLCv9sQNaoB": {
+    "cl-35274f0f22f5": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -232,7 +232,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "va7GArQZeHmBjrnf8drYM4": {
+    "cl-d69d6654b0ff": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -242,7 +242,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "xmR3ELhNHeAwQTmYu7psmr": {
+    "cl-1a0429768f55": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -252,7 +252,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "hVCGpQzYHm3xsLXzKjHUUb": {
+    "cl-d8f4ea289067": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -262,7 +262,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "rYv3GsLYAAZXC5GWfBJ6ZB": {
+    "cl-ad1a6be6afb4": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -272,7 +272,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "k46ovNjS1zkGLBSu1E7mtS": {
+    "cl-b0672f7c18d3": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -282,7 +282,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "uDakNfrTcP9v3kBytKf7Fb": {
+    "cl-d9fb600d3bcb": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -292,7 +292,7 @@
       "confidence": "high",
       "outside_db": "4moms breeze cotton jersey play yard sheets (CPSC recall 13-115, Feb 2013) - accessory sheets only, not the play yard itself."
     },
-    "7QSs8Ei8Tfvm2EoUGov5uv": {
+    "cl-1e9a4cb4c169": {
       "item": "product",
       "recall_ids": [
         "23042"
@@ -304,7 +304,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "7xhCPR4H3W6p7aqP7cMft3": {
+    "cl-1ceed79647bb": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -314,7 +314,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "ojczKoDxt6B7CUy63nQUUm": {
+    "cl-5dd71deeb089": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -324,7 +324,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "s1EWBtPad2osTdRbtzUngW": {
+    "cl-9c3ad5837f7e": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -334,7 +334,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "6LjCjREYjw9AhaiuJKwyeL": {
+    "cl-33ac6970b747": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -344,7 +344,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "8Z6HVK35NkBZUkjAGtQqqL": {
+    "cl-9f9720cf7eef": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -354,7 +354,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "iR1ziNZREJowFAAFyULYoW": {
+    "cl-38fab14e9dfb": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -364,7 +364,7 @@
       "confidence": "low",
       "outside_db": null
     },
-    "57NuochMR53hChaLF1xXWL": {
+    "cl-e93b441ff6aa": {
       "item": "part",
       "recall_ids": [],
       "recall_match": "no",
@@ -374,7 +374,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "kUfZEshHwjUDvamAVWUEGk": {
+    "cl-c6508f22d842": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -384,7 +384,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "riYiJtXs8j8J6RS5ULjh2f": {
+    "cl-0b638202312a": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",
@@ -394,7 +394,7 @@
       "confidence": "high",
       "outside_db": null
     },
-    "cxbwywtWfXb19gdsGKwhpj": {
+    "cl-9861b399550e": {
       "item": "product",
       "recall_ids": [],
       "recall_match": "no",

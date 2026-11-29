@@ -1,2744 +1,2744 @@
 {
  "labeller": "AI reviewer (Claude), 2026-11-25, titles for all, photos for a sample",
  "labels": {
-  "188957402106": {
+  "eb-0901e66befb7": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toy or playset, not an infant sleeper"
   },
-  "206578468935": {
+  "eb-237af599f827": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "empty toy box only"
   },
-  "257857483834": {
+  "eb-80d7d6f0ee7f": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toy or playset, not an infant sleeper"
   },
-  "197901213839": {
+  "eb-48465a4c8fa0": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "toy or playset, not an infant sleeper"
   },
-  "317470600326": {
+  "eb-06481d3e1543": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toy or playset, not an infant sleeper"
   },
-  "398377153680": {
+  "eb-a0a219f24a73": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "toy guitar sharing the name"
   },
-  "165010427337": {
+  "eb-3a3932a8b08c": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "1984 Mattel toy rocker, not a sleeper"
   },
-  "117526470051": {
+  "eb-23019482c511": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "toy or playset, not an infant sleeper"
   },
-  "960222344916": {
+  "eb-ecbe97a3b9df": {
    "type": "crib_bumper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "padded crib bumper for sale"
   },
-  "178554518136": {
+  "eb-b151e712eea2": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "284051754664": {
+  "eb-62205aeb7bae": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "353648069671": {
+  "eb-92769ef37b4b": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows mesh crib liner, not padded bumper"
   },
-  "257854387117": {
+  "eb-e6ea7ecd7788": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "900094744977": {
+  "eb-a18598c2ce18": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "960008242515": {
+  "eb-0779e639491f": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "396123013892": {
+  "eb-276110796479": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "278075190163": {
+  "eb-5065c5e02039": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "sewing pattern or leaflet only"
   },
-  "358525625142": {
+  "eb-a514557c6b69": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "820212169049": {
+  "eb-97eaf52a4c91": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "257857161530": {
+  "eb-3d2ccd456de5": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "334534285394": {
+  "eb-970e6444232d": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "126158584986": {
+  "eb-624e42e0315e": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "137672843182": {
+  "eb-9a503006ba07": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "223972874618": {
+  "eb-1ada029b4cff": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "297738559905": {
+  "eb-273ddb5cfd81": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cutter fabric panels to sew, not finished"
   },
-  "198727987224": {
+  "eb-bf79232bbce5": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "115831737857": {
+  "eb-b3f80f3679bc": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cutter fabric panels to sew, not finished"
   },
-  "315504111186": {
+  "eb-06fe256a12b9": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "175044084225": {
+  "eb-cdfc55550dcd": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "128055200049": {
+  "eb-2527d8076ef9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "335079651308": {
+  "eb-bb7d2f836247": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "335598598981": {
+  "eb-60416fd8c78f": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "toddler bed rail, not a crib bumper"
   },
-  "266340994862": {
+  "eb-6e23917af9be": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "205675836585": {
+  "eb-58436751388b": {
    "type": "crib_bumper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "sewing pattern or leaflet only"
   },
-  "267848111787": {
+  "eb-c415561500af": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "168458761470": {
-   "type": "in_bed_sleeper",
-   "is_it": "yes",
-   "condition": "unknown",
-   "photo_checked": false,
-   "why": "Snuggle Me infant lounger"
-  },
-  "860167939616": {
-   "type": "in_bed_sleeper",
-   "is_it": "yes",
-   "condition": "unknown",
-   "photo_checked": false,
-   "why": "infant lounger or nest itself"
-  },
-  "187122851381": {
-   "type": "in_bed_sleeper",
-   "is_it": "yes",
-   "condition": "unknown",
-   "photo_checked": true,
-   "why": "infant lounger or nest itself"
-  },
-  "377669784998": {
-   "type": "in_bed_sleeper",
-   "is_it": "yes",
-   "condition": "unknown",
-   "photo_checked": false,
-   "why": "infant lounger or nest itself"
-  },
-  "800334257578": {
+  "eb-4b0aebed6b8c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "236391667274": {
+  "eb-430018a56dac": {
+   "type": "in_bed_sleeper",
+   "is_it": "yes",
+   "condition": "unknown",
+   "photo_checked": false,
+   "why": "infant lounger or nest itself"
+  },
+  "eb-bd7c38f29cbd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "257350981517": {
+  "eb-7e154b26c87f": {
+   "type": "in_bed_sleeper",
+   "is_it": "yes",
+   "condition": "unknown",
+   "photo_checked": false,
+   "why": "infant lounger or nest itself"
+  },
+  "eb-0d51f705666b": {
+   "type": "in_bed_sleeper",
+   "is_it": "yes",
+   "condition": "unknown",
+   "photo_checked": false,
+   "why": "Snuggle Me infant lounger"
+  },
+  "eb-9228ca290fe6": {
+   "type": "in_bed_sleeper",
+   "is_it": "yes",
+   "condition": "unknown",
+   "photo_checked": true,
+   "why": "infant lounger or nest itself"
+  },
+  "eb-951860441797": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "baby lounger pillow a baby lies in"
   },
-  "127992496143": {
+  "eb-9c66d8a29e13": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "168628371043": {
+  "eb-30922684b341": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "357648919902": {
+  "eb-4b2e4c20e584": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "137323300153": {
+  "eb-af0430cfd282": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168862917739": {
+  "eb-80e0d5bcc50c": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "318632678715": {
+  "eb-f6dc9279a574": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "398307361699": {
+  "eb-8973785fd0cb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "206669507013": {
+  "eb-11b6e7e99035": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800411224743": {
+  "eb-edf918eed04a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "860129823049": {
+  "eb-b81b861fdd53": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "366791936292": {
+  "eb-658eb01b554a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "820389560310": {
+  "eb-9608f29b829b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "236991745178": {
+  "eb-8940402450e0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "137947628409": {
+  "eb-81779a3d7527": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "168458769229": {
+  "eb-f2e49d1e4ad1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "327464209559": {
+  "eb-421f8ea027dc": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "366648895543": {
+  "eb-88b28d78ea88": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "327464207473": {
+  "eb-d2cc59295ea4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "128212780915": {
+  "eb-47d1b0d4f57e": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "prone comfort cushion, not clearly a nest"
   },
-  "800652944033": {
+  "eb-f896d62f1112": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800411228146": {
+  "eb-f897e4c97120": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "800855226332": {
+  "eb-dfecdeb7bbe7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "287671499174": {
+  "eb-8bc17583e08c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "820393887120": {
+  "eb-1b3c320ebfeb": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "840153358868": {
+  "eb-6db7ddfdb403": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "920094122095": {
+  "eb-768406e28966": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800798529064": {
+  "eb-db559d2a4f70": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant swing, not a lounger"
   },
-  "318627387732": {
+  "eb-a88c64f38c71": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800788268981": {
+  "eb-050db4b11271": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "168399536404": {
+  "eb-9e86fb28787f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "800652948676": {
+  "eb-5982b91aae2b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "168880011459": {
+  "eb-bb459cca1f27": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "237202768070": {
+  "eb-0771fc651041": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307207714062": {
+  "eb-b315ce308c11": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800652912566": {
+  "eb-4cd1b64ed18f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "407376816693": {
+  "eb-25ba20ba88e5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "317528985198": {
+  "eb-6e11f7d65683": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "920011021190": {
+  "eb-7760cbea925a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "128142894847": {
+  "eb-183023bf42be": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "880074129124": {
+  "eb-16614ef29a6e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "168884684974": {
+  "eb-67c31480c772": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "840155025291": {
+  "eb-75ed60c4e5a5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "800652774799": {
+  "eb-8f6b57437b46": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "307298023150": {
+  "eb-7fa9e1101d32": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "820359234696": {
+  "eb-afed8d494966": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "336915583779": {
+  "eb-412fc4cf321f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "820108435734": {
+  "eb-556d9e47001c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "840134970335": {
+  "eb-72dd3d2b8532": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "307225398257": {
+  "eb-05d2f2d7b371": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "baby lounger pillow a baby lies in"
   },
-  "198436388111": {
+  "eb-6128d7622567": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "920153519756": {
+  "eb-d8b2a5f57ae4": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307238082410": {
+  "eb-e4a0683d398f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800124388383": {
+  "eb-4d18124e5978": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "baby lounger pillow a baby lies in"
   },
-  "366836220783": {
+  "eb-84877d2798cf": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "117523592076": {
+  "eb-290d5e64e718": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "205721049610": {
+  "eb-a6371f103621": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "377018484843": {
+  "eb-678e9eea6a13": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "336906815892": {
+  "eb-791ebe20f09e": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": true,
    "why": "chair or rocker frame, not a lounger"
   },
-  "940100131245": {
+  "eb-63948f1ceec4": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168884684639": {
+  "eb-433943442f49": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "206682382011": {
+  "eb-365d8b70d044": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "298738504296": {
+  "eb-aa69f0ed9dba": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "117421352382": {
+  "eb-28c8a4ffd15d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "205853670930": {
+  "eb-f7efa5e4fea7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "960146584088": {
+  "eb-45322b5aa6e0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "198410542761": {
+  "eb-8a4e34bb9576": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "900099516247": {
+  "eb-ced12269d435": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "860143443029": {
+  "eb-53dc50908c25": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "toddler-size lounger, not clearly infant"
   },
-  "168702991069": {
+  "eb-2b3e8072ba41": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "287650220300": {
+  "eb-962fc035b8e3": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307252104507": {
+  "eb-74ee780a5688": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows full Snuggle Me lounger"
   },
-  "820370783823": {
+  "eb-e8158c56a3df": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "158315375879": {
+  "eb-bde2d281003a": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "860086749801": {
+  "eb-833b08f81593": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "168698733527": {
+  "eb-b0c74b655307": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "920139876169": {
+  "eb-f6511edf5cb4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "186359123940": {
+  "eb-073d0018a0e1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": true,
    "why": "photo: boxed Pharmedoc lounger with cotton cover"
   },
-  "960236980623": {
+  "eb-e0e193948468": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "377618109720": {
+  "eb-33f53f82cdee": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "920117018430": {
+  "eb-c133ef13ef49": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168885059023": {
+  "eb-714fc35112ff": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "117442862163": {
+  "eb-49a068ca767f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "398447813380": {
+  "eb-6e2be53b0989": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "407360995490": {
+  "eb-1067e807f6dc": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "840129733942": {
+  "eb-303fac91ba4d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "257844718972": {
+  "eb-49cc6cdfe42d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "287257265217": {
+  "eb-682f494771e1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "287739866901": {
+  "eb-f026da7188ae": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "327463942448": {
+  "eb-0a379803cd38": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "117521451801": {
+  "eb-638c49d815a6": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "287755869778": {
+  "eb-3f3c164e0dd8": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "234640549642": {
+  "eb-cf0b18ab6e07": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307296225469": {
+  "eb-853454510557": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "227574725344": {
+  "eb-762cc594f0c7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "358876441960": {
+  "eb-8625f09d56d1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "168665516982": {
+  "eb-dfdc34517052": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "197560677831": {
+  "eb-a3eadb8c13e2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "188830066652": {
+  "eb-c8b835c811af": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800684384785": {
+  "eb-415c6ce0410d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800822569458": {
+  "eb-0f279a62fef1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant swing, not a lounger"
   },
-  "820356731005": {
+  "eb-8519b3cbc8fb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "227251206747": {
+  "eb-6e0630f82cb9": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "860112123254": {
+  "eb-70cd492cecf4": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "389636174446": {
+  "eb-a62b1d9d0e67": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "267777209598": {
+  "eb-f48aa3f43012": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "136875430254": {
+  "eb-706ba43bb600": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "147537227625": {
+  "eb-33b0b09cf798": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "365140133542": {
+  "eb-d5c4ef4ba9c3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800790960916": {
+  "eb-f185e997bd12": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168825041845": {
+  "eb-3b257ad2d233": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "318515697901": {
+  "eb-543b5809b416": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "860157274397": {
+  "eb-cca56dda9300": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "920037179959": {
+  "eb-4a9768939a2f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "267553522292": {
+  "eb-539fc9a29ba1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "377398057716": {
+  "eb-4ae0536e03fb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "377568327669": {
+  "eb-9ea7332a6fbb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800855226310": {
+  "eb-0b13e4eee19d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "158076309272": {
+  "eb-ad743acb5d9b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "336904268105": {
+  "eb-0cf64f513d47": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "407179508331": {
+  "eb-e40810cd3726": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "137487669044": {
+  "eb-d8a77f7f6f25": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168877132313": {
+  "eb-909e6a6bbaa8": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "407321578569": {
+  "eb-0bbc0a78343e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "940098578552": {
+  "eb-050e8c5388ce": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "920115657025": {
+  "eb-4b38ebfe68a3": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168797488603": {
+  "eb-3353df9421f9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "336849681028": {
+  "eb-44cde82ec15b": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "920160121314": {
+  "eb-bb1db82229e3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "128110507878": {
+  "eb-3f6562c1b8bb": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "820108430305": {
+  "eb-292ebc5782ad": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "800855226334": {
+  "eb-bf1442ac1d65": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "318265956223": {
+  "eb-1c2317a26f71": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "168646052440": {
+  "eb-a2f774a7d160": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "366825619895": {
+  "eb-9f374a0f3ee5": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "189057973341": {
+  "eb-5ed246ad6b9a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "307082183422": {
+  "eb-f3eeee488f50": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "307261625695": {
+  "eb-f7e593ce8bd3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "234548322703": {
+  "eb-25205ada1b2f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307125003152": {
+  "eb-7ed33f7bc807": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "158219058804": {
+  "eb-af9515b532a2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800910185016": {
+  "eb-368b0bb05022": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "287672428301": {
+  "eb-18a5a3966ba8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "168547646387": {
+  "eb-8c69506eea07": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "188069398329": {
+  "eb-b49aba54b68c": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "298597601666": {
+  "eb-8a59512dd219": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "820201301306": {
+  "eb-b55c2a1af483": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "257844241468": {
+  "eb-c77198e3c869": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "168304906319": {
+  "eb-93ec395f72cc": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows Boppy slipcover only"
   },
-  "377667403516": {
+  "eb-6f3c29a44613": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800855226336": {
+  "eb-b9d634c31728": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307237271067": {
+  "eb-e1d943efb71c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "860152616088": {
+  "eb-9187fff725f0": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "137946345080": {
+  "eb-f4a3658e1b50": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "800855226319": {
+  "eb-c37e86d1b9b5": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "226891782456": {
+  "eb-19dbf810be50": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "820212169451": {
+  "eb-b8f480601f54": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800855226309": {
+  "eb-b0410251df9e": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "880126407748": {
+  "eb-008800d6f4ba": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "335579675615": {
+  "eb-0d0ec3109818": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "960194096364": {
+  "eb-cf7e21a02f6c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "398217986196": {
+  "eb-bbd6e564d334": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "800901148713": {
+  "eb-15defa541d64": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "257191991361": {
+  "eb-8bb69e91868a": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "206573283973": {
+  "eb-bb97ac03c0a0": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "234640556777": {
+  "eb-2239677ea25c": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "128207153128": {
+  "eb-5874b609ac18": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307244964292": {
+  "eb-8b2416d38cc8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "257819971549": {
+  "eb-05b66f37a1c3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "366718587157": {
+  "eb-d4d021765cee": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "137946345049": {
+  "eb-2c7bf98f232d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "820268074170": {
+  "eb-d8a01c040ae6": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant lounger or nest itself"
   },
-  "287369237846": {
+  "eb-1b2dfcad720c": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "198555855865": {
+  "eb-0afcc6623bc6": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "298740840040": {
+  "eb-e2dc47707002": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "287369237842": {
+  "eb-9b2915286b33": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "257860547211": {
+  "eb-31ab3893675e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "920108710393": {
+  "eb-fe20c423e0ec": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "157660697026": {
+  "eb-03e92582d7bc": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307231637077": {
+  "eb-39fc7250aff2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows nest lounger in bundle"
   },
-  "267822253677": {
+  "eb-42d0746b379b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "840010792659": {
+  "eb-e05c535fa5e7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "287727448584": {
+  "eb-2f98084364b8": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "stroller seat inlay, not a lounger"
   },
-  "287754321411": {
+  "eb-949be94f1a7b": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "video monitor sharing the brand name"
   },
-  "206718313259": {
+  "eb-b8e49ac40128": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Baby Delight Snuggle Nest in-bed sleeper"
   },
-  "168874448358": {
+  "eb-5fcaa647942c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Baby Delight Snuggle Nest in-bed sleeper"
   },
-  "178050035366": {
+  "eb-87984f6add9e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "136855039245": {
+  "eb-386e77745de2": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "closet dividers, not a product for sleep"
   },
-  "147612996451": {
+  "eb-2dbfaedfe2e1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "bunting bag, not a lounger"
   },
-  "398426428436": {
+  "eb-3df819fa0000": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "206606539784": {
+  "eb-7ff2cea87142": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307296209202": {
+  "eb-8b765182a48c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "128191152955": {
+  "eb-12059bcfb17f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "replacement sheet only"
   },
-  "267639019213": {
+  "eb-588202337992": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "358300308127": {
+  "eb-56534af71452": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "newborn photography prop"
   },
-  "287451154820": {
+  "eb-583a53542578": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "820357936233": {
+  "eb-a2aeea1a548a": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "video monitor sharing the brand name"
   },
-  "267628964169": {
+  "eb-e339a0a58707": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "bird nest figurine"
   },
-  "407345760910": {
+  "eb-df6dce945dac": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "single component only, not complete lounger"
   },
-  "287145155204": {
+  "eb-4f07f1fe4100": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "closet dividers, not a product for sleep"
   },
-  "267618938087": {
+  "eb-117fa1272e0a": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "video monitor sharing the brand name"
   },
-  "336713647172": {
+  "eb-870f4a26bfc7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "newborn photography prop"
   },
-  "800855226315": {
+  "eb-af9035258388": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "116439180202": {
+  "eb-14fdfab75618": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "greeting card"
   },
-  "407363105542": {
+  "eb-0842abfca22e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "287037278868": {
+  "eb-3bdf5da8b7d5": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "video monitor sharing the brand name"
   },
-  "880137294906": {
+  "eb-fb9c98b20031": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "147694353219": {
+  "eb-76bbfcb8c80c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "227626272017": {
+  "eb-c56e3c00c156": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "147694353390": {
+  "eb-c91464abd059": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "880150704836": {
+  "eb-c12ca99af331": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "198772155214": {
+  "eb-c31ef6af7054": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "188914908075": {
+  "eb-7963833c4100": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "137940172217": {
+  "eb-02db0e8a0e2a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "117533677850": {
+  "eb-c0c112c94bdd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "960196110533": {
+  "eb-0c660ed2b981": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "206516367037": {
+  "eb-43ff1d9e1d9b": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "playmat, not a lounger"
   },
-  "920153019729": {
+  "eb-2fae543d2a3d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "137622307266": {
+  "eb-67d63b8bdf81": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "365646614846": {
+  "eb-06487078491a": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "386172395588": {
+  "eb-061646c000d7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "820240756053": {
+  "eb-4e2da47d87b6": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "307258181094": {
+  "eb-b4454598c0a0": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "147592723189": {
+  "eb-c05a048fd4da": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "147692814921": {
+  "eb-768a908b0095": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "198808077345": {
+  "eb-dc135036297c": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "bag or tote only"
   },
-  "287483709943": {
+  "eb-3220c2f12d36": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "photo shows full Deluxe+ dock in case"
   },
-  "206697315633": {
+  "eb-329b57bccbb4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "840059636224": {
+  "eb-e4f362ef4eb4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "267793491223": {
+  "eb-6e877ad28317": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "800864825331": {
+  "eb-7020288826e7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "880150285915": {
+  "eb-4ea6ad522878": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "336872385029": {
+  "eb-e48aaeb761b0": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "toddler-size lounger, not clearly infant"
   },
-  "267843709457": {
+  "eb-795240908353": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "820104836599": {
+  "eb-f14359f1af3d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "406979924121": {
+  "eb-bb844931af6f": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": true,
    "why": "photo: DockATot KIND cardboard bassinet, not lounger"
   },
-  "206704056606": {
+  "eb-2508d1af87bf": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "206644196483": {
+  "eb-6c7713fcc18f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "960130199130": {
+  "eb-06b15c9572e7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "227567201551": {
+  "eb-f65b58066af2": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "237086365212": {
+  "eb-f566cc870176": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "267845166368": {
+  "eb-859506f0a9ce": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "227630255239": {
+  "eb-bbd025c9a909": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "880017544014": {
+  "eb-8fc822837d97": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "photo shows DockATot Deluxe lounger"
   },
-  "327378721559": {
+  "eb-a7dd1061e667": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "820357887587": {
+  "eb-af22f899c307": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "860174954474": {
+  "eb-a13720b750ce": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "198790731163": {
+  "eb-da6da52026e6": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "257775721734": {
+  "eb-37fb6e10efb8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "257846775598": {
+  "eb-ffb2b2342752": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "bag or tote only"
   },
-  "168798875174": {
+  "eb-f821c71bbed5": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "wearable sleep bag, not a lounger"
   },
-  "147594250253": {
+  "eb-c0db21898489": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "940031076045": {
+  "eb-7067e3c78cdc": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "bag or tote only"
   },
-  "127974990551": {
+  "eb-bb640b4d3b6c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "257849296593": {
+  "eb-b62d992443c7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "bag or tote only"
   },
-  "389669773644": {
+  "eb-b42bae89b014": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "playmat, not a lounger"
   },
-  "800881820782": {
+  "eb-de5c820ac8f2": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "single component only, not complete lounger"
   },
-  "960147556314": {
+  "eb-6aa6fe562900": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "adult pregnancy or nursing wedge pillow"
   },
-  "820299972689": {
+  "eb-91d7656919d4": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "327470832622": {
+  "eb-41ce8bc249eb": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "147118556088": {
+  "eb-d1e6800cc110": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "198775593835": {
+  "eb-014be7d02cbb": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "wearable sleep bag, not a lounger"
   },
-  "227455502253": {
+  "eb-5624537c5958": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "257830153005": {
+  "eb-19c3602d2e87": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "257849439442": {
+  "eb-1bd2eaee1501": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "137729739299": {
+  "eb-0491aed12170": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "860129230297": {
+  "eb-ff913feedc58": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "900047317306": {
+  "eb-6531b88b5430": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "198784234147": {
+  "eb-3d895feaf626": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "178549290586": {
+  "eb-2b7d99e17eaa": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "198790694419": {
+  "eb-98ba5817ad61": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "327470887215": {
+  "eb-cae3e6dfddcf": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "405839691652": {
+  "eb-eeb694ba97e1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "playmat, not a lounger"
   },
-  "800692725955": {
+  "eb-9e129d521488": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "407139982328": {
+  "eb-a58a28384eaa": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "860095193014": {
+  "eb-2d03b93762ee": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "toddler-size lounger, not clearly infant"
   },
-  "237113203589": {
+  "eb-6766aa2295f7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "336884067266": {
+  "eb-2b7cd404ce39": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "407216753445": {
+  "eb-72ea89b406a8": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "820213996522": {
+  "eb-b9a995aa2a6b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "198759407113": {
+  "eb-43a986e11ba1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "wearable sleep bag, not a lounger"
   },
-  "800666474097": {
+  "eb-7bf29c58f660": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "single component only, not complete lounger"
   },
-  "318750486489": {
+  "eb-0a4a0ada1b2d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "800877859939": {
+  "eb-b3686d91b151": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "318559664230": {
+  "eb-e19985379716": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "117485503623": {
+  "eb-e8fd09634e5a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "298401111463": {
+  "eb-17647afe631d": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "860020516502": {
+  "eb-cc23e4da23c7": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "117506649346": {
+  "eb-22d922965cd4": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "205787482237": {
+  "eb-94b9804b5895": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "327303785889": {
+  "eb-9754e002ea67": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "377547969127": {
+  "eb-8c9f49cd3e16": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "158225766691": {
+  "eb-33baa4faf41a": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "398152659505": {
+  "eb-c385eeda561c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "336529770366": {
+  "eb-10fa5e9aea67": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "407323336786": {
+  "eb-89935e026dc7": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "DockATot Deluxe infant lounger"
   },
-  "840108361085": {
+  "eb-749f2682de70": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "bag or tote only"
   },
-  "287752843362": {
+  "eb-8d00d71ddce2": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "366419917308": {
+  "eb-0cd62d2b90b8": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "335838909461": {
+  "eb-65ec897e6c55": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "new",
    "photo_checked": false,
    "why": "accessory only, not the lounger"
   },
-  "197039097197": {
+  "eb-61e8d70eede6": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "317073739202": {
+  "eb-c4240aa5fbc2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "DockATot Deluxe infant lounger"
   },
-  "227603412767": {
+  "eb-4da6998a2168": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo shows full Deluxe+ dock in case"
   },
-  "298536810606": {
+  "eb-c9a03175e4ed": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "bedside sleeper listing, product unclear"
   },
-  "257640339624": {
+  "eb-32b38b83a188": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "234548322700": {
+  "eb-db5a659c56c1": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "820155979468": {
+  "eb-5ff2716224df": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": false,
    "why": "cover or slipcover only"
   },
-  "287740405071": {
+  "eb-635c7c336d1e": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "model train track sleepers"
   },
-  "325407633744": {
+  "eb-9ec43ca4857a": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "photo: child lounge seat, not infant sleeper"
   },
-  "860150872043": {
+  "eb-9cbc869b5fad": {
    "type": "inclined_sleeper",
    "is_it": "no",
    "condition": "used",
    "photo_checked": false,
    "why": "model train track sleepers"
   },
-  "227615987330": {
+  "eb-2568fead83c9": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "117372169154": {
+  "eb-7fe6782e4690": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "900102941787": {
+  "eb-8175c9963fa2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "168845991359": {
+  "eb-be1ecb22cf1b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "168884685137": {
+  "eb-fcf7c7b7daf0": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
    "photo_checked": true,
    "why": "infant rocker seat, not the lounger"
   },
-  "198584959061": {
+  "eb-e3825b9f907f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "177926192660": {
+  "eb-250f8bd8cdb2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "177594197889": {
+  "eb-9da9225c5019": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "198366647179": {
+  "eb-d978eff24084": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "377433849409": {
+  "eb-0efc33cd9ad0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "198760624307": {
+  "eb-f0e4704a1c9b": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "147521498452": {
+  "eb-40283b69b1c3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "358812926175": {
+  "eb-e3d150ad699e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "206688391461": {
+  "eb-e4b557c39c0e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "206536947256": {
+  "eb-9e8e27f615b1": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "407363131217": {
+  "eb-59ba513fa1fe": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "327328969280": {
+  "eb-893154195872": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "178530166349": {
+  "eb-fed51cc8c2fc": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "178132656394": {
+  "eb-e04b5970badd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "287468745585": {
+  "eb-0e83b6d1e492": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "820301171992": {
+  "eb-7781329a7dd3": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "156730417633": {
+  "eb-2efb2487013d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "178244049790": {
+  "eb-d7a1989369e0": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "900062516345": {
+  "eb-8a291f24a098": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "137434063105": {
+  "eb-0f1559ae569e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "397587472184": {
+  "eb-8af3a5567b4e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "infant lounger or nest itself"
   },
-  "158143425426": {
+  "eb-3e8d48c02157": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "336693800187": {
+  "eb-8aaa1b5a6d86": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "398136146133": {
+  "eb-9ad2243d5714": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "toddler-size lounger, not clearly infant"
   },
-  "405938661991": {
+  "eb-3d40bd1ecea2": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "376777375196": {
+  "eb-be82d6a2db61": {
    "type": "in_bed_sleeper",
    "is_it": "unclear",
    "condition": "unknown",
    "photo_checked": true,
    "why": "toddler-size lounger, not clearly infant"
   },
-  "377500469905": {
+  "eb-2ea49f3d0a8d": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "377545191167": {
+  "eb-22a4588f467c": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "377604501329": {
+  "eb-8813c0cfb69e": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "new",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "227534778959": {
+  "eb-93f529284f20": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "227534821031": {
+  "eb-112184612a9f": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "396934760492": {
+  "eb-6371bae19cd6": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "used",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "227534804034": {
+  "eb-2a54a8eaa392": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "227591567507": {
+  "eb-7703ec322967": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": false,
    "why": "Snuggle Me infant lounger"
   },
-  "960221636785": {
+  "eb-e237b6905fdd": {
    "type": "in_bed_sleeper",
    "is_it": "yes",
    "condition": "unknown",
    "photo_checked": true,
    "why": "Snuggle Me infant lounger"
   },
-  "357111201499": {
+  "eb-7337173028af": {
    "type": "in_bed_sleeper",
    "is_it": "no",
    "condition": "unknown",
