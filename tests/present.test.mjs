@@ -82,7 +82,7 @@ test('report to CPSC: only likely flags whose sale is ruled out, with a clean li
 test('ask the seller: eBay opens its message box; other sites open the listing; a screenshot opens nothing', () => {
   const ebay = present({ ...listing, id: '102345678901', url: 'https://www.ebay.com/itm/102345678901?itmprp=x' }, { level: 'possible', kind: 'recall', card });
   assert.equal(ebay.messageUrl, 'https://www.ebay.com/itm/102345678901?m2mOpen=1');
-  const cl = present({ ...listing, id: 'upTYnx8vqnFUqdbVYj5Pdc', url: 'https://www.craigslist.org/view/d/gardena-bassinet/upTYnx8vqnFUqdbVYj5Pdc?x=1' }, { level: 'possible', kind: 'recall', card });
-  assert.equal(cl.messageUrl, 'https://www.craigslist.org/view/d/gardena-bassinet/upTYnx8vqnFUqdbVYj5Pdc');
+  const cl = present({ ...listing, id: 'Ab3dEf6hIj9kLm2nOp5qRs', url: 'https://www.craigslist.org/view/d/gardena-bassinet/Ab3dEf6hIj9kLm2nOp5qRs?x=1' }, { level: 'possible', kind: 'recall', card });
+  assert.equal(cl.messageUrl, 'https://www.craigslist.org/view/d/gardena-bassinet/Ab3dEf6hIj9kLm2nOp5qRs');
   assert.equal(present({ ...listing, url: '' }, { level: 'possible', kind: 'recall', card }).messageUrl, '');
 });

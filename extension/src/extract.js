@@ -28,8 +28,8 @@ export function siteOfUrl(url) {
   try { return readable(new URL(url)); } catch { return null; }
 }
 
-// Facebook's card link is named "Baby lounger, $5, Charlotte, NC, listing 1100087906213990"; its photo is named
-// "Baby lounger in Charlotte, NC"; its text is the price, the title and the place on three lines (November 2026).
+// Facebook's card link is named "Baby lounger, $5, Springfield, IL, listing 1056789012345678"; its photo is named
+// "Baby lounger in Springfield, IL"; its text is the price, the title and the place on three lines (November 2026).
 const FB_PRICE = /^(?:\$[\d,]+(?:\.\d{2})?|free)+$/i;
 const FB_PLACE = /^[^,]{2,40}, [A-Z]{2}$|\b\d+(?:\.\d+)?\s*(?:mi|km|miles)\b/;
 export function facebookTitle(link) {

@@ -1278,8 +1278,8 @@ listings when the session running it restarted, and went on from there with `--r
   field. The numbers above come from the triage code and the device's answer instead
   (`tools/sixth-rule.mjs`). Fixed for later runs.
 - **A duplicate, found by the seventh review.** Two of the 7 are the same Craigslist post listed twice (same title,
-  price and photo: "Brand New in a Package Newborn Baby Nest", ids `3QsxrpnbkwhLoXdzkrFawL` and
-  `mBK4CPDPmCgSpktyKYkWp4`). Counted once: 5 of 6 caught. Five other titles appear twice or more in the set (each a
+  price and photo: "Brand New in a Package Newborn Baby Nest", ids `cl-a21d6dffc677` and
+  `cl-f5dd2acdf00c`). Counted once: 5 of 6 caught. Five other titles appear twice or more in the set (each a
   "no"), and the fifth set has three such titles.
 - **What weakens it.** Seven listings that must be flagged is few; each is 14 points. The labels are AI labels, not a
   parent's. The searches were aimed at the rule's own kind of listing (section 24), so the share of listings it fires
@@ -1467,7 +1467,7 @@ The eighth AI review (Claude, not a person) scored 0.16.0 at 4.5, 4.0, 3.5 and 4
 **Facebook Marketplace in the extension.** The extension now reads Facebook Marketplace search pages, item pages, and
 an item opened in a dialog over a search (`extension/src/extract.js`). On facebook.com it reads Marketplace pages
 only: the feed, messages, profiles and groups are never read (unit test `tests/extract.test.mjs`). The card's title
-comes from the link's name ("Baby lounger, $5, Charlotte, NC, listing 1100…"), cut at the price. On an item page,
+comes from the link's name ("Baby lounger, $5, Springfield, IL, listing 1056…"), cut at the price. On an item page,
 Facebook's own general recall notice and the seller's profile are left out of the description, so they never count as
 the seller's words. Facebook changes its page many times a second, so the content script now scans at least every
 2 s while the page keeps changing instead of waiting for it to settle.
