@@ -129,7 +129,7 @@ sharing, every phone and extension would pay for the same entry again.
   [FieldGuide.kt](../android/app/src/main/java/app/web/stillrecalled/data/FieldGuide.kt)). Every other device reads it
   instead of calling Gemini. The web page, which writes no entries, reads them too.
 - **Firebase Authentication signs each device in anonymously**: no account and no personal data. The security rules
-  ([firestore.rules](firestore.rules)) then allow an entry to be written once, by a signed-in caller, in the field
+  ([firestore.rules](../firestore.rules)) then allow an entry to be written once, by a signed-in caller, in the field
   guide's exact shape. No overwrite, no delete, no listing.
 - **App Check is enforced on Firestore** as on AI Logic. The rules are tested on the Firestore emulator
   (`npm run test:rules`, 7 tests).

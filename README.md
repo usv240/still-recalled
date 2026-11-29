@@ -26,8 +26,8 @@ A recall notice reaches the first owner. The next owner sees only a listing.
 - **Selling them is against federal law.** Inclined sleepers and padded crib bumpers have been banned from sale
   since November 2022, whatever their age
   ([Safe Sleep for Babies Act](https://www.govinfo.gov/content/pkg/PLAW-117publ126/html/PLAW-117publ126.htm)).
-- **They are still for sale secondhand.** In 2026, Consumer Reports found banned or recalled baby sleep products on
-  all four marketplaces it checked
+- **They are still for sale secondhand.** In 2026, Consumer Reports found banned or recalled children's products
+  for sale on all four marketplaces it checked
   ([Consumer Reports, 2026](https://www.consumerreports.org/babies-kids/how-to-avoid-unsafe-used-baby-gear-when-shopping-online-a7805010094/)).
 - **Sellers use generic names** like "baby sleeper/rocker", which keyword filters miss
   ([Consumer Reports, 2019](https://www.consumerreports.org/product-safety/recalled-products-are-being-sold-on-craigslist-facebook-marketplace/)).
@@ -37,8 +37,8 @@ A recall notice reaches the first owner. The next owner sees only a listing.
   ([Mercari Reuse Report, 2022](https://www.prnewswire.com/news-releases/mercaris-second-annual-reuse-report-reveals-american-parents-projected-to-spend-12-8-billion-on-secondhand-products-for-kids-and-babies-by-2030--301611314.html)),
   and 63% say it is hard to tell whether used equipment is safe
   ([C.S. Mott Children's Hospital poll, 2023](https://mottpoll.org/reports/used-still-safe-parent-views-pre-owned-child-equipment)).
-- **Few recalled products come back.** Only 22% of the children's products recalled in 2022 were returned, replaced
-  or repaired ([Kids In Danger, via 6abc](https://6abc.com/post/kids-in-danger-recall-report-children-product-safety/15296263/)).
+- **Few recalled products come back.** Of the 2022 recall reports that Kids In Danger could analyze, only 22% of
+  the recalled children's products were returned, replaced or repaired ([Kids In Danger, via 6abc](https://6abc.com/post/kids-in-danger-recall-report-children-product-safety/15296263/)).
 
 Every figure, with its source and date, is in [docs/research/sources.md](docs/research/sources.md).
 
@@ -74,27 +74,32 @@ flowchart LR
     L["Listing<br/>title and photo"] --> W
 
     subgraph DEVICE["On your device: Chrome or Android"]
-        W["Word rules<br/>plain code"] --> N["Gemini Nano<br/>looks at the listing"]
+        W["Word rules<br/>plain code"]
+        N["Gemini Nano<br/>looks at title and photo"]
         G[("Field guide<br/>10,089 CPSC recalls")]
         W -.-> G
+        W -- "baby gear that<br/>needs a look" --> N
     end
-
-    N -- "clear" --> NB["No badge"]
-    N -- "flagged or uncertain" --> C
 
     subgraph CLOUD["In the cloud: Firebase AI Logic"]
-        C["Gemini<br/>confirms against<br/>the recall notice"]
+        C["Gemini<br/>checks against<br/>the recall notice"]
     end
 
+    W -- "not baby gear" --> NB["No badge"]
+    W -- "title names<br/>a risky type" --> C
+    N -- "looks fine" --> NB
+    N -- "flagged or unsure" --> C
     C -- "lookup_recalls()" --> G
     G -- "matching recalls" --> C
-    C --> B["Badge and card<br/>on the listing"]
+    C -- "confirmed" --> B["Badge and card<br/>on the listing"]
+    C -- "not a match" --> NB
 ```
 
 1. **The cloud teaches the device.** Gemini read all 10,089 CPSC recalls since 1973, once, and wrote a short
    field-guide entry for each. The guide ships with the app.
 2. **The device screens every listing.** Word rules check each listing against the guide, and Gemini Nano looks at
-   the baby products the words leave open. Most listings never leave the device.
+   the baby products that need a look. A title that already names a risky type goes straight to the cloud. Most
+   listings never leave the device.
 3. **The cloud confirms.** Only flagged or uncertain listings go to Gemini in the cloud, with the full recall
    notice and its photo.
 4. **The cloud asks the device.** When a listing names no brand, cloud Gemini recognises the product in the photo
