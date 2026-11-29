@@ -60,11 +60,11 @@ test('verdict uses "an" before a vowel sound', async () => {
 
 test('report to CPSC: only likely flags whose sale is ruled out, with a clean listing link and no verdict', async () => {
   const { cpscReport, reportable, CPSC_REPORT_URL } = await import('../shared/present.mjs');
-  const ebay = { ...listing, id: '960198699912', url: 'https://www.ebay.com/itm/960198699912?itmprp=enc%3AAQAL&itmmeta=xyz' };
+  const ebay = { ...listing, id: '102345678901', url: 'https://www.ebay.com/itm/102345678901?itmprp=enc%3AAQAL&itmmeta=xyz' };
   const recall = present(ebay, { level: 'likely', kind: 'recall', card });
   assert.ok(reportable(recall));
   assert.match(recall.report, /^A recalled product listed for sale online\./);
-  assert.match(recall.report, /Listing: https:\/\/www\.ebay\.com\/itm\/960198699912\n/);   // no search-page tracking
+  assert.match(recall.report, /Listing: https:\/\/www\.ebay\.com\/itm\/102345678901\n/);   // no search-page tracking
   assert.match(recall.report, /CPSC recall 24719/);
   assert.match(recall.report, /appears to be/);
   assert.doesNotMatch(recall.report, /illegal|itmprp/i);
@@ -80,8 +80,8 @@ test('report to CPSC: only likely flags whose sale is ruled out, with a clean li
 });
 
 test('ask the seller: eBay opens its message box; other sites open the listing; a screenshot opens nothing', () => {
-  const ebay = present({ ...listing, id: '960198699912', url: 'https://www.ebay.com/itm/960198699912?itmprp=x' }, { level: 'possible', kind: 'recall', card });
-  assert.equal(ebay.messageUrl, 'https://www.ebay.com/itm/960198699912?m2mOpen=1');
+  const ebay = present({ ...listing, id: '102345678901', url: 'https://www.ebay.com/itm/102345678901?itmprp=x' }, { level: 'possible', kind: 'recall', card });
+  assert.equal(ebay.messageUrl, 'https://www.ebay.com/itm/102345678901?m2mOpen=1');
   const cl = present({ ...listing, id: 'upTYnx8vqnFUqdbVYj5Pdc', url: 'https://www.craigslist.org/view/d/gardena-bassinet/upTYnx8vqnFUqdbVYj5Pdc?x=1' }, { level: 'possible', kind: 'recall', card });
   assert.equal(cl.messageUrl, 'https://www.craigslist.org/view/d/gardena-bassinet/upTYnx8vqnFUqdbVYj5Pdc');
   assert.equal(present({ ...listing, url: '' }, { level: 'possible', kind: 'recall', card }).messageUrl, '');
